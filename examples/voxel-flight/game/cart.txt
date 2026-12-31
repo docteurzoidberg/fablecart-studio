@@ -1,0 +1,10 @@
+# Saves of the players belong to this id: never change it, but remove it from a copy that becomes another game.
+id=j5eng85d9xvsqede
+title=Voxel Flight
+author=Fablecart
+# One short sentence for sites and menus: what the player does.
+description=Fly over a valley and catch the balloons. The ground is made of cubes with or without textures, or smooth.
+players=1
+# An image of sprites.txt.
+icon=things.balloon
+source=open

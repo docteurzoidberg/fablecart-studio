@@ -1,0 +1,10 @@
+# Saves of the players belong to this id: never change it, but remove it from a copy that becomes another game.
+id=d2iaquk8khghuk4z
+title=Swarm
+author=Fablecart
+# One short sentence for sites and menus: what the player does.
+description=The 512 sprites of a frame, all turned, enlarged and colored from one small drawing.
+players=1
+# An image of sprites.txt.
+icon=gem
+source=open

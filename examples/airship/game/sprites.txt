@@ -1,0 +1,12 @@
+# What every view uses. The palettes are in palettes.sprites.txt, written by make_art.py.
+sheet side    file=assets/sheets/side.png    size=112x64
+anim  side.fly   frames=0,1  speed=20
+sheet back    file=assets/sheets/back.png    size=80x80
+anim  back.fly   frames=0,1  speed=20
+sheet top     file=assets/sheets/top.png     size=48x88
+image top.shadow  frame=1
+sheet shade   file=assets/sheets/shade.png     size=48x16
+sheet things  file=assets/sheets/things.png  size=24x24
+sheet clouds  file=assets/sheets/clouds.png  size=64x32
+sheet puffs   file=assets/sheets/clouds.png  size=16x16
+sheet far     file=assets/sheets/far.png     size=16x16

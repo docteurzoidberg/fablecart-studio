@@ -1,0 +1,85 @@
+echo delay=230 feedback=32 volume=40
+
+# Effects
+sound shot    wave=noise note=G6 slide=-90 length=60 decay=110 sustain=0 volume=62
+sound boom    wave=noise note=C5 slide=-50 length=300 decay=600 sustain=20 release=400 volume=85 priority=8 echo=30
+sound crash   wave=noise note=A4 slide=-40 length=70 decay=160 sustain=0 volume=60
+sound ping    wave=square notes=E7,B6 step=20 length=40 decay=50 sustain=0 volume=26
+sound hit     wave=noise note=C4 slide=-60 length=50 decay=90 sustain=0 volume=70
+sound swing   wave=noise note=C6 slide=60 length=40 decay=60 sustain=0 volume=22
+sound hurt    wave=saw note=E3 slide=-60 length=120 decay=160 sustain=0 volume=55 priority=7
+sound door    wave=triangle notes=C3,G2 step=50 length=100 decay=70 sustain=0 volume=80
+sound click   wave=square note=C6 length=15 decay=20 sustain=0 volume=26
+sound skid    wave=noise note=E7 slide=-12 length=130 attack=15 decay=120 sustain=50 volume=17 priority=2
+sound horn    wave=saw note=F4 length=230 sustain=90 volume=32
+sound splash  wave=noise note=C6 slide=-25 length=350 decay=500 sustain=10 release=300 volume=60
+sound spray   wave=noise note=C8 length=700 attack=60 sustain=80 release=200 volume=28 priority=7
+sound cash    wave=square duty=25 notes=B5,E6,B6 step=60 length=260 volume=48 priority=7
+sound crate   wave=square duty=25 notes=C5,G5,C6 step=50 length=200 volume=46 priority=7
+sound step    wave=triangle notes=E5,G5,C6 step=70 length=280 volume=66 priority=7
+sound done    wave=square duty=25 notes=C5,E5,G5,C6,E6,G6 step=90 length=700 release=250 volume=50 priority=9 echo=30
+sound fail    wave=saw notes=G4,F#4,F4,E4 step=130 length=600 volume=46 priority=9
+sound tick    wave=square note=A6 length=30 decay=30 sustain=0 volume=36 priority=7
+sound ring    wave=square duty=25 notes=E6,G#6,E6,G#6,E6,G#6,E6,G#6 step=40 length=320 volume=34 priority=6
+sound start   wave=square duty=25 notes=A4,C5,E5,A5 step=60 length=320 volume=50 priority=9
+
+# Lasting sounds, tuned while they play
+sound engine  wave=saw note=C2 length=hold attack=40 sustain=100 release=80 volume=30 priority=8
+sound siren   wave=triangle note=A4 vibrato=450 speed=1 length=hold attack=100 sustain=100 release=200 volume=40 priority=6
+
+# Instruments
+sound slap  wave=square duty=25 volume=52 decay=130 sustain=30 release=50
+sound deep  wave=triangle volume=70 decay=220 sustain=55 release=60
+sound keys  wave=square duty=13 volume=27 decay=130 sustain=20 release=80 echo=35
+sound lead  wave=square duty=50 volume=34 decay=160 sustain=50 release=110 vibrato=18 echo=35 length=hold
+sound pad   wave=saw volume=25 attack=60 decay=300 sustain=50 release=250 echo=30 length=hold
+sound kick  wave=triangle note=C3 slide=-250 volume=70 attack=0 decay=110 sustain=0
+sound snare wave=noise note=E6 volume=38 attack=0 decay=100 sustain=0
+sound hat   wave=noise note=B9 volume=25 attack=0 decay=30 sustain=0
+
+# Title: a slow walk at night
+song title tempo=96
+deep:  A2 - . A2 . . C3 . D3 - . D#3 . E3 . . | G2 - . G2 . . B2 . C3 - . B2 . G2 . . | F2 - . F2 . . A2 . C3 - . C3 . A2 . . | E2 - . E2 . . G#2 . B2 - . D3 . E3 . .
+keys:  . . A4 . . . C5 . . . E5 . . C5 . . | . . G4 . . . B4 . . . D5 . . B4 . . | . . F4 . . . A4 . . . C5 . . A4 . . | . . E4 . . . G#4 . . . B4 . . D5 . .
+lead:  E5 - - - - - D5 C5 A4 - - - - - . . | D5 - - - - - C5 B4 G4 - - - - - . . | C5 - - - - - A4 C5 F5 - - - E5 - D5 - | E5 - - - - - - - G#4 - B4 - D5 - . .
+kick:  x . . . . . x . x . . . . . . .
+snare: . . . . x . . . . . . . x . . .
+hat:   x . x . x . x x x . x . x . x .
+
+# Radio 1: funk
+song funk tempo=112
+slap:  E2! . E3 . . E2 . G2 . A2 . A#2 B2 . D3 . | E2! . E3 . . E2 . G2 . B2 . A2 G2 . D2 . | A2! . A3 . . A2 . C3 . D3 . D#3 E3 . G3 . | B2! . B3 . . A2 . G2 . F#2 . G2 A2 . B2 .
+keys:  . . . . G4 . . G4 . . . G4 . . . . | . . . . G4 . . G4 . . . A4 . G4 . . | . . . . C5 . . C5 . . . C5 . . . . | . . . . A4 . . A4 . . . B4 . A4 . .
+keys#2: . . . . D5 . . D5 . . . D5 . . . . | . . . . D5 . . D5 . . . E5 . D5 . . | . . . . G5 . . G5 . . . G5 . . . . | . . . . D#5 . . D#5 . . . F#5 . D#5 . .
+lead:  . . . . . . . . . . . . . . . . | B4 - D5 - E5 - - - . . G5 - E5 - . . | . . . . . . . . . . . . . . . . | F#5 - - E5 D5 - B4 - A4 - B4 - . . . .
+kick:  x . . . . . x . . x . . . . x .
+snare: . . . . x . . . . . . . x . . x
+hat:   x . x x x . x . x . x x x . x .
+
+# Radio 2: fast electro
+song night tempo=138
+deep:  D2 . D2 D3 . D2 . D3 D2 . D2 D3 . D2 C3 . | A#1 . A#1 A#2 . A#1 . A#2 A#1 . A#1 A#2 . A#1 A2 . | G1 . G1 G2 . G1 . G2 G1 . G1 G2 . G1 F2 . | A1 . A1 A2 . A1 . A2 C2 . C2 C3 . C#2 C#3 .
+pad:   D4 - - - - - - - - - - - - - - - | D4 - - - - - - - - - - - F4 - - - | D4 - - - - - - - - - - - - - - - | E4 - - - - - - - - - - - - - - -
+keys:  D5 . F5 . A5 . F5 . D5 . F5 . C6 . A5 . | D5 . F5 . A#5 . F5 . D5 . F5 . A5 . F5 . | D5 . G5 . A#5 . G5 . D5 . G5 . A5 . G5 . | C#5 . E5 . A5 . E5 . C#5 . E5 . G5 . E5 .
+kick:  x . . . x . . . x . . . x . . .
+snare: . . . . x . . . . . . . x . . .
+hat:   . . x . . . x . . . x . . . x x
+
+# Radio 3: lazy reggae
+song coast tempo=84
+deep:  C2 . . C2 . . E2 . G2 . . . E2 . C2 . | A1 . . A1 . . C2 . E2 . . . C2 . A1 . | F2 . . F2 . . A2 . C3 . . . A2 . F2 . | G2 . . G2 . . B2 . D3 . . . B2 . G2 .
+keys:  . . E4 . . . E4 . . . E4 . . . E4 E4 | . . C4 . . . C4 . . . C4 . . . C4 C4 | . . F4 . . . F4 . . . F4 . . . F4 F4 | . . G4 . . . G4 . . . G4 . . . G4 G4
+keys#2: . . G4 . . . G4 . . . G4 . . . G4 G4 | . . E4 . . . E4 . . . E4 . . . E4 E4 | . . A4 . . . A4 . . . A4 . . . A4 A4 | . . B4 . . . B4 . . . B4 . . . B4 B4
+lead:  G5 - - - E5 - . . D5 - C5 - . . . . | A4 - C5 - E5 - - - . . . . . . . . | A5 - - - F5 - . . E5 - F5 - . . . . | D5 - - - - - B4 - G4 - - - . . . .
+kick:  . . . . . . . . x . . . . . . .
+snare: . . . . . . . . x . . . . . . x
+hat:   x . x x x . x . x . x x x . x .
+
+# The police is close
+song chase tempo=150
+slap:  A1! A1 A2 . A1 A1 G2 . A1 A1 A2 . C3 . B2 G2 | F1! F1 F2 . F1 F1 E2 . F1 F1 F2 . A2 . G2 E2 | G1! G1 G2 . G1 G1 F2 . G1 G1 G2 . B2 . A2 F2 | E1! E1 E2 . E1 E1 D2 . E1 E1 G#2 . B2 . D3 E3
+keys:  A4 . . A4 . . A4 . . . C5 . . . B4 . | A4 . . A4 . . A4 . . . C5 . . . A4 . | B4 . . B4 . . B4 . . . D5 . . . B4 . | B4 . . B4 . . B4 . . . G#4 . B4 . D5 .
+lead:  E5 - - - - - . . D#5 - E5 - G5 - E5 - | C5 - - - - - . . . . . . . . . . | D5 - - - - - . . C#5 - D5 - F5 - D5 - | E5 - - - D5 - - - B4 - - - G#4 - - -
+kick:  x . . x x . . . x . . x x . x .
+snare: . . . . x . . . . . . . x . . .
+hat:   x . x . x . x . x . x . x . x x

@@ -1,0 +1,36 @@
+# layer 1, the top
+.........
+.........
+r...r...r
+r...r...r
+r.......r
+# layer 2
+.........
+...rrr...
+r.rrrrr.r
+r.rrrrr.r
+r...r...r
+# layer 3
+...yyy...
+..rrrrr..
+rrrrrrrrr
+rrrrrrrrr
+d..rrr..d
+# layer 4
+...ywy...
+..rrrrr..
+rrrrrrrrr
+rrrrrrrrr
+d..rrr..d
+# layer 5
+.........
+...ddd...
+r.ddddd.r
+r.ddddd.r
+r...d...r
+# layer 6, the bottom
+.........
+.........
+r...d...r
+r...d...r
+r.......r

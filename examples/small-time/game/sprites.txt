@@ -1,0 +1,245 @@
+# Every picture of the game. AGENTS.md describes this format.
+
+# ---- Light of the day. The number after "#" is the entry of the first color of the line.
+# Pictures and texts use the entries 0 to 35, the ground 36 to 62, the buildings the others, 8 for each material:
+# glass, dark wall, wall, light wall, dark roof, roof, light roof, and the windows that are lit from the sunset on.
+
+palette day    10131f 0b0c14 23263a 3f4556 626b7e 959daf cdd4dc faf9f2 #   0 black to white
+palette day    771c2b cf2f3c ff7466                                    #   8 red
+palette day    c9641f f4b52e ffe88f                                    #  11 orange, yellow
+palette day    1d5236 36944a 86cf62                                    #  14 green
+palette day    1d2f70 2f66cc 7cbcf5                                    #  17 blue
+palette day    4b2467 9148b8 e98bcb                                    #  20 purple
+palette day    f2bd92 9c6238 5a3724                                    #  23 skin and brown
+palette day    1b2f45 6da3b8                                           #  26 glass
+palette day    125059 25a39a 86e3d2                                    #  28 teal
+palette day    7f1420 ffffff 000000 2b1a14 ff9b3a                      #  31 blood, white, black, dark brown, fire
+palette day    44464f 4d4f59 575a65                                    #  36 asphalt
+palette day    d9d6c4 e0a83a                                           #  39 paint on the street
+palette day    8b8478 9f988a aea798 c9c3b2                             #  41 sidewalk, curb
+palette day    457a3a 528b42 64a04d                                    #  45 grass
+palette day    1d4f80 24609a 2f74b0 8fc4dd                             #  48 water, foam
+palette day    6b4c34 7f5c3e 926c4a                                    #  52 planks
+palette day    6f7078 7c7d85 898a92                                    #  55 yards
+palette day    c2a878 d0b888                                           #  58 paths
+palette day    6c665d 55565e 376231                                    #  60 shade on a sidewalk, a yard, grass
+palette day    2a3b52 6e3b32 94503f b0654e 5c4a48 786260 9a817c 2a3b52 #  63 brick
+palette day    22384f 77705f 9d957f bdb49b 7e7867 a29b87 c6bfaa 22384f #  71 sandstone
+palette day    1d3a5a 3d5a78 527799 7099ba 414f60 576a80 7d92a8 1d3a5a #  79 glass tower
+palette day    26303f 54575f 71757f 8f949e 4a4d56 63676f 888c95 26303f #  87 concrete
+palette day    2b3348 8a5a2c b87d3c d79c55 8f5a34 b57544 d49a63 2b3348 #  95 ochre
+palette day    24303a 35605c 47807a 64a198 35534f 4a716b 6f988f 24303a # 103 verdigris
+palette day    3a2b32 8f8a86 b9b3ac dcd6cc 8a332c b04538 cf6650 3a2b32 # 111 house, red roof
+palette day    3a2b32 8d8b80 b5b3a5 d9d6c6 3b4a66 50638a 7488ae 3a2b32 # 119 house, blue roof
+palette day    333333 7a2f28 a8443a c55c4e 9c3d33 bd5144 d77566 333333 # 127 red container
+palette day    333333 24486e 336496 4a80b4 2f5a88 3f74a9 6496c6 333333 # 135 blue container
+palette day    333333 80702a ae9a3c cab656 a08c34 c0aa48 dac872 333333 # 143 yellow container
+palette day    26303f 9aa0a6 c3c9ce e6eaec b0b6bb d3d8db f2f4f4 26303f # 151 white, public buildings
+
+palette sunset 10121d 0b0c13 242536 404350 636775 9798a3 d0cdcd fef0e1 #   0 black to white
+palette sunset 791b28 d22d38 ff705f                                    #   8 red
+palette sunset cc611d f8af2b ffe085                                    #  11 orange, yellow
+palette sunset 1d4f32 378f45 88c85b                                    #  14 green
+palette sunset 1d2d68 3062be 7eb5e4                                    #  17 blue
+palette sunset 4c2360 9345ab ec86bd                                    #  20 purple
+palette sunset f6b688 9e5f34 5b3521                                    #  23 skin and brown
+palette sunset 1b2d40 6f9dab                                           #  26 glass
+palette sunset 124d53 269d8f 88dbc3                                    #  28 teal
+palette sunset 81131e fff6ed 000000 2c1913 ff9636                      #  31 blood, white, black, dark brown, fire
+palette sunset 483c39 524440 5c4d49                                    #  36 asphalt
+palette sunset e6b88d ed902a                                           #  39 paint on the street
+palette sunset 937256 a98363 b8906d d5a880                             #  41 sidewalk, curb
+palette sunset 49692a 577830 6a8a37                                    #  45 grass
+palette sunset 1f445c 26536f 32647f 98a99f                             #  48 water, foam
+palette sunset 714125 874f2d 9b5d35                                    #  52 planks
+palette sunset 766056 836c60 917769                                    #  55 yards
+palette sunset ce9056 dc9e62                                           #  58 paths
+palette sunset 725843 5a4a44 3a5423                                    #  60 shade on a sidewalk, a yard, grass
+palette sunset 2d333b 753324 9d452d bb5738 624034 7f5445 a36f59 ffe08a #  63 brick
+palette sunset 243039 7e6044 a6805b c89b70 86674a ac8561 d2a47a ffe08a #  71 sandstone
+palette sunset 1f3241 414d56 57666e 778486 454445 5c5b5c 857e79 fff0b0 #  79 glass tower
+palette sunset 28292d 594b44 78655b 987f72 4e423e 695950 90786b ffe08a #  87 concrete
+palette sunset 2e2c34 924d20 c36c2b e4863d 984d25 c06531 e18447 ffe9a8 #  95 ochre
+palette sunset 26292a 385342 4b6e58 6a8a6d 384739 4e614d 768367 ffe08a # 103 verdigris
+palette sunset 3d2524 987760 c49a7c e9b893 922c20 bb3b28 db583a ffe08a # 111 house, red roof
+palette sunset 3d2524 95785c c09a77 e6b88f 3f4049 555563 7b757d ffe08a # 119 house, blue roof
+palette sunset 362c25 81281d b23a2a d14f38 a53425 c84631 e46549 ffe08a # 127 red container
+palette sunset 362c25 263e4f 36566c 4e6e82 324d62 43647a 6a818f ffe08a # 135 blue container
+palette sunset 362c25 88601e b8842b d69d3e aa7825 cc9234 e7ac52 ffe08a # 143 yellow container
+palette sunset 28292d a38a78 cfad94 f4c9aa bb9d87 e0ba9e ffd2b0 ffe08a # 151 white, public buildings
+
+palette night  0e111d 0a0b13 1e2137 363c51 555e77 8189a5 b1bad0 d8dae5 #   0 black to white
+palette night  671929 b32939 dd6660                                    #   8 red
+palette night  ae581d d39e2b ddcb87                                    #  11 orange, yellow
+palette night  194833 2f8246 74b55d                                    #  14 green
+palette night  19296a 2959c1 6ba5e8                                    #  17 blue
+palette night  412061 7d3fae ca7ac0                                    #  20 purple
+palette night  d1a58a 875635 4e3022                                    #  23 skin and brown
+palette night  172941 5e8fae                                           #  26 glass
+palette night  104654 208f92 74c7c6                                    #  28 teal
+palette night  6e121e dddff1 000000 251713 dd8837                      #  31 blood, white, black, dark brown, fire
+palette night  1f233e 232845 282d4f                                    #  36 asphalt
+palette night  646b99 67542d                                           #  39 paint on the street
+palette night  40425e 494c6c 505477 5c628b                             #  41 sidewalk, curb
+palette night  203d2d 264633 2e503c                                    #  45 grass
+palette night  0d2864 113078 163a89 4262ac                             #  48 water, foam
+palette night  312629 3a2e30 43363a                                    #  52 planks
+palette night  33385e 393f68 3f4572                                    #  55 yards
+palette night  59545e 605c6a                                           #  58 paths
+palette night  323349 272b49 193126                                    #  60 shade on a sidewalk, a yard, grass
+palette night  131e40 331e27 442831 51333d 2a2538 37314b 474161 ffe08a #  63 brick
+palette night  101c3e 37384a 484b63 575a79 3a3c50 4b4e69 5b6085 ffe08a #  71 sandstone
+palette night  0d1d46 1c2d5e 263c77 344d91 1e284b 283564 394983 fff0b0 #  79 glass tower
+palette night  111831 272c4a 343b63 424a7b 222743 2e3457 3f4674 ffe08a #  87 concrete
+palette night  141a38 3f2d22 553f2f 634e42 422d29 533b35 624d4d ffe9a8 #  95 ochre
+palette night  11182d 183048 21405f 2e5177 182a3e 223953 334c70 ffe08a # 103 verdigris
+palette night  1b1627 424569 555a86 656b9f 3f1a22 51232c 5f333e ffe08a # 111 house, red roof
+palette night  1b1627 414664 535a81 646b9a 1b2550 25326c 354488 ffe08a # 119 house, blue roof
+palette night  171a28 38181f 4d222d 5b2e3d 481f28 572935 633b50 ffe08a # 127 red container
+palette night  171a28 112456 173275 22408c 162d6a 1d3a84 2e4b9a ffe08a # 135 blue container
+palette night  171a28 3b3821 504d2f 5d5b43 4a4629 585538 646459 ffe08a # 143 yellow container
+palette night  111831 475081 5a65a1 6a75b8 515b92 616cab 6f7abe ffe08a # 151 white, public buildings
+
+# ---- The ground: 1 to 27 in the drawings are the entries 36 to 62, t u v are the black to gray entries 2 3 4
+colors ground  0 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 0 2 3 4
+
+sheet ground         file=assets/sheets/ground.txt  size=16x16
+# The first image of each kind of ground, in the order of KINDS in city.ts.
+image ground.sea     frame=0
+image ground.road    frame=4
+image ground.walk    frame=40
+image ground.lawn    frame=58
+image ground.house   frame=62
+image ground.yard    frame=63
+image ground.dock    frame=67
+image ground.trail   frame=69
+image ground.zebra   frame=73
+image ground.quay    frame=75
+# Made by make_shade.py: the same ground in the shade of the buildings.
+sheet shaded         file=assets/sheets/shaded.txt  size=16x16
+
+map   city           file=assets/maps/city.txt      sheet=ground
+# Sea, sidewalk, grass, yard, planks, path. City.ts adds the grain, the curbs and the shade of the buildings.
+tiles ground  "~"=0  " "=40 "*"=58 "%"=63 "|"=67 "/"=69
+# Streets: asphalt, and "+" at the top left of each crossing; up and down [()] with every other row [::]; across, from top
+# to bottom, ' _ - , ; where one walks across.
+tiles ground  ":"=4  "+"=4  "["=8  "("=12 ")"=16 "]"=20 "'"=24 "_"=28 "-"=32 ","=36 "!"=73 "="=74
+# Quays: the digits are placed as on a keypad, and tell on which side the land is. Then the corners with land on two sides.
+tiles ground  "1"=75 "2"=79 "3"=83 "4"=87 "6"=91 "7"=95 "8"=99 "9"=103 "<"=107 ">"=111 "{"=115 "}"=119
+# Trees: in the park, big and small in a garden, in the street, on a square.
+tiles ground  "t"=58 "T"=58 "i"=58 "o"=40 "j"=63
+# Buildings, one rectangle each: office, house, hospital, police, bank (vault), spray shop, garage (wrench), glass tower, ochre
+# offices, workshops of brick and concrete, warehouses of brick, concrete and ochre, annex.
+tiles ground  "D"=62 "H"=62 "X"=62 "P"=62 "V"=62 "Z"=62 "W"=62 "G"=62 "O"=62 "N"=62 "M"=62 "K"=62 "L"=62 "Q"=62 "A"=62
+# Containers: red, blue, yellow. In capitals, two of them, one on the other.
+tiles ground  "r"=62 "b"=62 "y"=62 "R"=62 "B"=62 "Y"=62
+# Places, all listed in places.ts. Start, first car, doors of the hospital and of the police, places in front of the garage, the
+# spray shop, the bank and the hideout, middle of the park with a crate, docks, boat, phones, the three shops of the second job, and the
+# cars of the jobs: van, Vipera, Baroness.
+tiles ground  "s"=40 "c"=40 "x"=40 "q"=40 "w"=40 "z"=40 "v"=40 "u"=40 "k"=69 "d"=67 "e"=67 "p"=40 "f"=40 "n"=40 "l"=40 "a"=40
+# Crates: gun, machine gun, health, bribe.
+tiles ground  "g"=40 "m"=40 "h"=40 "$"=40
+
+# ---- Cars, painted in blue: every other paint replaces 17 18 19, the dark, middle and light shades
+colors blue    0
+colors red     17=8  18=9  19=10
+colors green   17=14 18=15 19=16
+colors white   17=5  18=6  19=7
+colors purple  17=20 18=21 19=22
+colors teal    17=28 18=29 19=30
+colors yellow  17=11 18=12 19=13
+colors gray    17=3  18=4  19=5
+colors black   17=1  18=2  19=3
+colors burnt   17=1  18=2  19=3  7=2 9=2 11=34 13=2 22=2 24=34 25=2 26=1 27=2
+colors gold    17=11 18=12 19=13 13=7
+colors shadow  all=1
+
+sheet compact        file=assets/sheets/compact.txt  size=14x23
+sheet sedan          file=assets/sheets/sedan.txt    size=14x26
+image sedan.taxi     frame=1
+image sedan.patrol   frame=2
+sheet sport          file=assets/sheets/sport.txt    size=14x25
+sheet pickup         file=assets/sheets/pickup.txt   size=14x28
+sheet van            file=assets/sheets/van.txt      size=14x28
+sheet limo           file=assets/sheets/limo.txt     size=14x33
+sheet beacon         file=assets/sheets/beacon.txt   size=8x3
+image beacon.red     frame=0
+image beacon.blue    frame=1
+sheet beam           file=assets/sheets/beam.txt     size=28x34
+
+# ---- People: 12 is the shirt, 25 the hair, 23 the skin, 17 the trousers
+colors player        0
+colors police        12=17 25=1  17=2
+colors gang          12=21 25=14 17=2
+colors red-shirt     12=9  25=2  23=24 17=2
+colors green-shirt   12=15 25=11 17=25
+colors white-shirt   12=6  25=1  23=24
+colors teal-shirt    12=29 25=13 17=3
+colors pink-shirt    12=22 25=34 17=6
+colors blue-shirt    12=18 25=5  17=2
+
+sheet person         file=assets/sheets/person.txt   size=11x11
+image person.stand   frame=0
+image person.step    frame=1
+image person.punch   frame=2
+image person.aim     frame=3
+sheet body           file=assets/sheets/body.txt     size=14x13
+
+# ---- What happens in the streets
+sheet effect         file=assets/sheets/effect.txt   size=24x24
+image effect.yellow  frame=0
+image effect.red     frame=1
+image effect.dying   frame=2
+image effect.splash  frame=3
+sheet smoke          file=assets/sheets/smoke.txt    size=14x14
+image smoke.light    frame=0
+image smoke.dark     frame=1
+sheet spark          file=assets/sheets/spark.txt    size=2x2
+sheet bullet         file=assets/sheets/bullet.txt   size=3x4
+sheet skid           file=assets/sheets/skid.txt     size=9x3
+
+# ---- What stands in the city
+sheet tree           file=assets/sheets/tree.txt     size=28x28
+image tree.shade     frame=0
+image tree.leaves    frame=1
+image tree.top       frame=2
+sheet marker         file=assets/sheets/marker.txt   size=40x40
+sheet boat           file=assets/sheets/boat.txt     size=14x26
+sheet phone          file=assets/sheets/phone.txt    size=12x12
+colors ringing       9=11 7=32
+sheet crate          file=assets/sheets/crate.txt    size=14x14
+image crate.gun      frame=0
+image crate.machine  frame=1
+image crate.health   frame=2
+image crate.bribe    frame=3
+# Signs on the roofs.
+sheet cross          file=assets/sheets/cross.txt    size=12x12
+sheet star           file=assets/sheets/star.txt     size=24x16
+sheet dollar         file=assets/sheets/dollar.txt   size=14x15
+sheet spraycan       file=assets/sheets/spraycan.txt size=16x13
+
+# ---- Score and small map
+sheet arrow          file=assets/sheets/arrow.txt    size=12x11
+sheet heart          file=assets/sheets/heart.txt    size=7x7
+image heart.full     frame=0
+image heart.empty    frame=1
+sheet head           file=assets/sheets/head.txt     size=7x7
+sheet badge          file=assets/sheets/badge.txt    size=9x9
+colors off           12=2 13=2
+sheet dot            file=assets/sheets/dot.txt      size=4x4
+colors dot-police    12=9
+colors dot-spray     12=22
+colors dot-garage    12=11
+
+# ---- Big letters: a color for each of their five rows, from top to bottom
+sheet letters        file=assets/sheets/letters.txt  size=5x5
+colors sunset        0 13 12 12 11 9
+colors amount        0 13 13 12 12 11
+colors silver        0 7  7  6  6  5
+colors blood         0 10 9  9  8  8
+colors justice       0 19 19 18 18 17
+colors plain         all=7
+colors alert         all=10
+colors good-news     0 7 13 13 13 13
+colors bad-news      0 7 10 10 10 10
+colors new-paint     0 7 30 30 30 30

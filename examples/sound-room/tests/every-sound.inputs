@@ -1,0 +1,26 @@
+# Plays every sound of the room, holds the engine, then changes the song.
+30-31 a
+50-51 right
+55-56 a
+75-76 right
+80-81 a
+100-101 right
+105-106 a
+125-126 down
+130-131 a
+170-171 left
+175-176 a
+215-216 left
+220-221 a
+250-251 left
+255-256 a
+290-291 down
+295-296 a
+310-311 right
+315-316 a
+330-331 right
+335-336 a
+345-346 right
+350-430 a
+440-441 b
+590-591 b

@@ -1,0 +1,22 @@
+# Song and water of the evening.
+echo delay=330 feedback=45 volume=60
+
+sound harp   wave=triangle volume=64 attack=2 decay=500 sustain=8 release=400 echo=45
+sound flute  wave=sine volume=62 attack=60 decay=300 sustain=70 release=300 vibrato=14 speed=5 echo=50 length=hold
+sound low    wave=triangle volume=70 attack=20 decay=500 sustain=50 release=300 length=hold
+
+sound brook  wave=noise note=G7 volume=12 attack=900 sustain=100 length=hold priority=2
+
+song evening tempo=72
+harp:   G3 D4 G4 B4 D5 B4 G4 D4 G3 D4 G4 B4 D5 B4 G4 D4 | E3 B3 E4 G4 B4 G4 E4 B3 E3 B3 E4 G4 B4 G4 E4 B3
+harp:   C3 G3 C4 E4 G4 E4 C4 G3 C3 G3 C4 E4 G4 E4 C4 G3 | D3 A3 D4 F#4 A4 F#4 D4 A3 D3 A3 D4 F#4 A4 F#4 D4 A3
+harp:   G3 D4 G4 B4 D5 B4 G4 D4 G3 D4 G4 B4 D5 B4 G4 D4 | B2 F#3 B3 D4 F#4 D4 B3 F#3 B2 F#3 B3 D4 F#4 D4 B3 F#3
+harp:   C3 G3 C4 E4 G4 E4 C4 G3 D3 A3 D4 F#4 A4 F#4 D4 A3 | G3 D4 G4 B4 D5 B4 G4 D4 G3 D4 G4 B4 G4 - - .
+flute:  D5 - - - B4 - - - G5 - - - - - F#5 - | E5 - - - - - - - B4 - - - - - - .
+flute:  C5 - - - E5 - - - G5 - - - A5 - G5 - | F#5 - - - - - - - - - - - . . . .
+flute:  D5 - - - B4 - - - G5 - - - B5 - A5 - | F#5 - - - - - D5 - B4 - - - - - - .
+flute:  E5 - - - G5 - E5 - D5 - - - C5 - A4 - | G4 - - - - - - - - - - - . . . .
+low:    G2 - - - - - - - - - - - - - - . | E2 - - - - - - - - - - - - - - .
+low:    C2 - - - - - - - - - - - - - - . | D2 - - - - - - - - - - - - - - .
+low:    G2 - - - - - - - - - - - - - - . | B1 - - - - - - - - - - - - - - .
+low:    C2 - - - - - - . D2 - - - - - - . | G2 - - - - - - - - - - - - - - .

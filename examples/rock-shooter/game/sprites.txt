@@ -1,0 +1,20 @@
+palette space  000000 night=0b0d1e deep=1b2145 far=4a5488 near=c4cfe8 white=f4f4f4 yellow=ffcd75 red=e0425a
+palette space  rock=16:3a2f3f 5a4a58 7d6a70 a08c88 c8b8a8
+palette space  fire=24:5a2a3a b13e53 ef7d57 ffcd75 fff4c8
+palette space  planet=32:10132a 1c2350 2d3a78 46589e 6f84c0
+palette space  hull=9:9fb4d8 5a6ea8 2f3c70 3ad0e8
+
+sheet ship       file=assets/sheets/ship.txt       size=16x16
+image ship.fly   frame=0
+image ship.lean  frame=1
+sheet small      file=assets/sheets/small.txt
+image small.shot   frame=0
+anim  small.flame  frames=1,2  speed=20
+image small.life   frame=3
+
+sheet rocks      file=assets/sheets/rocks.png      size=32x32
+image rocks.middle  frame=1
+image rocks.big     frame=2
+sheet boom       file=assets/sheets/explosion.png  size=32x32
+anim  boom.boom  frames=0-7  speed=20  loop=no
+sheet planet     file=assets/sheets/planet.png     size=96x96

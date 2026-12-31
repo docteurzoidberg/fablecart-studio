@@ -1,0 +1,24 @@
+# The colors that landscape(7, 40) of the voxel library gives to the ground: 8 shades each.
+palette ground  water=40:shades(2f6fc0) sand=48:shades(d9c48a) grass=56:shades(5fae45) forest=64:shades(3d8a3c)
+palette ground  earth=72:shades(7a6a52) rock=80:shades(8c8a92) snow=88:shades(f2f5fb)
+
+# Made by make_blocks.py: tops of 8x8 pixels, and sides twice as high, whose lower half is for the cubes below the first one.
+sheet blocks         file=assets/sheets/blocks.png
+image blocks.water   at=0,0   size=8x8
+image blocks.sand    at=8,0   size=8x8
+image blocks.grass   at=16,0  size=8x8
+image blocks.forest  at=24,0  size=8x8
+image blocks.earth   at=32,0  size=8x8
+image blocks.rock    at=40,0  size=8x8
+image blocks.snow    at=48,0  size=8x8
+image blocks.turf    at=16,8  size=8x16
+image blocks.roots   at=24,8  size=8x16
+image blocks.cap     at=48,8  size=8x16
+
+texture water   top=blocks.water
+texture sand    top=blocks.sand
+texture grass   top=blocks.grass   side=blocks.turf
+texture forest  top=blocks.forest  side=blocks.roots
+texture earth   top=blocks.earth
+texture rock    top=blocks.rock
+texture snow    top=blocks.snow    side=blocks.cap

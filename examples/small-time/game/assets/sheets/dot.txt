@@ -1,0 +1,5 @@
+# A place on the small map, in the color of the target.
+.11.
+1cc1
+1cc1
+.11.

@@ -1,0 +1,7 @@
+# One corner of the sight, flipped for the others. 1 is its outline, 2 its color.
+# top left
+11111
+12221
+12111
+121..
+111..

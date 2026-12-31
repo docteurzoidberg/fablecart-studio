@@ -1,0 +1,35 @@
+# Sounds and waltz of the airship.
+echo delay=260 feedback=35 volume=50
+
+sound tune   wave=square duty=25 volume=72 attack=14 decay=200 sustain=60 release=120 vibrato=12 speed=6 echo=35 length=hold
+sound second wave=triangle volume=76 attack=20 decay=250 sustain=55 release=150 echo=35 length=hold pan=30
+sound oom    wave=triangle volume=100 attack=4 decay=260 sustain=25 release=100
+sound pah    wave=square duty=50 volume=40 attack=4 decay=120 sustain=10 release=80 pan=-30
+sound pah2   wave=square duty=50 volume=40 attack=4 decay=120 sustain=10 release=80 pan=-15
+sound brush  wave=noise note=A8 volume=26 attack=2 decay=60 sustain=0
+
+sound hum    wave=saw note=A1 volume=14 attack=500 sustain=100 length=hold priority=2
+sound mist   wave=noise note=C7 slide=700 length=500 attack=250 decay=300 sustain=60 release=500 volume=46 echo=40
+
+song waltz tempo=152 beats=3
+tune:   F#5 - - - - - - - E5 - D5 - | A5 - - - - - - - F#5 - - - | G5 - - - - - F#5 - E5 - G5 - | F#5 - - - - - - - - - - .
+tune:   E5 - - - - - - - D5 - C#5 - | B4 - - - - - - - D5 - - - | C#5 - - - - - B4 - A4 - C#5 - | E5 - - - - - - - - - - .
+tune:   F#5 - - - - - - - E5 - D5 - | A5 - - - - - - - D6 - - - | B5 - - - - - A5 - G5 - B5 - | A5 - - - - - - - F#5 - - .
+tune:   G5 - - - - - F#5 - E5 - D5 - | C#5 - - - - - E5 - A4 - C#5 - | D5 - - - - - - - - - - - | - - - - - . . . . . . .
+second: D5 - - - - - - - - - - . | F#5 - - - - - - - - - - . | E5 - - - - - - - - - - . | D5 - - - - - - - - - - .
+second: C#5 - - - - - - - - - - . | G4 - - - - - - - - - - . | E4 - - - - - - - - - - . | A4 - - - - - - - - - - .
+second: D5 - - - - - - - - - - . | F#5 - - - - - - - - - - . | G5 - - - - - - - - - - . | F#5 - - - - - - - D5 - - .
+second: B4 - - - - - - - - - - . | A4 - - - - - - - G4 - - . | F#4 - - - - - - - - - - - | - - - - - . . . . . . .
+oom:    D3 . . . . . . . . . . . | F#3 . . . . . . . . . . . | G3 . . . . . . . . . . . | D3 . . . . . . . . . . .
+oom:    A2 . . . . . . . . . . . | G2 . . . . . . . . . . . | A2 . . . . . . . . . . . | A2 . . . . . . . . . . .
+oom:    D3 . . . . . . . . . . . | F#3 . . . . . . . . . . . | G3 . . . . . . . . . . . | D3 . . . . . . . . . . .
+oom:    G2 . . . . . . . . . . . | A2 . . . . . . . . . . . | D3 . . . . . . . . . . . | D2 . . . . . . . . . . .
+pah:    . . . . F#4 . . . F#4 . . . | . . . . F#4 . . . F#4 . . . | . . . . G4 . . . G4 . . . | . . . . F#4 . . . F#4 . . .
+pah:    . . . . G4 . . . G4 . . . | . . . . G4 . . . G4 . . . | . . . . G4 . . . G4 . . . | . . . . G4 . . . G4 . . .
+pah:    . . . . F#4 . . . F#4 . . . | . . . . F#4 . . . F#4 . . . | . . . . G4 . . . G4 . . . | . . . . F#4 . . . F#4 . . .
+pah:    . . . . G4 . . . G4 . . . | . . . . G4 . . . G4 . . . | . . . . F#4 . . . F#4 . . . | . . . . F#4 . . . . . . .
+pah2:   . . . . A4 . . . A4 . . . | . . . . A4 . . . A4 . . . | . . . . B4 . . . B4 . . . | . . . . A4 . . . A4 . . .
+pah2:   . . . . C#4 . . . C#4 . . . | . . . . B3 . . . B3 . . . | . . . . C#4 . . . C#4 . . . | . . . . C#4 . . . C#4 . . .
+pah2:   . . . . A4 . . . A4 . . . | . . . . A4 . . . A4 . . . | . . . . B4 . . . B4 . . . | . . . . A4 . . . A4 . . .
+pah2:   . . . . B3 . . . B3 . . . | . . . . C#4 . . . C#4 . . . | . . . . A3 . . . A3 . . . | . . . . A3 . . . . . . .
+brush:  . . . . x . . . x . . .

@@ -1,0 +1,21 @@
+echo delay=290 feedback=40 volume=50
+
+sound bell   wave=sine volume=78 attack=2 decay=420 sustain=12 release=300 echo=45
+sound soft   wave=triangle volume=50 attack=200 decay=400 sustain=75 release=600 length=hold
+sound bass   wave=triangle volume=82 attack=8 decay=300 sustain=60 release=120 length=hold
+sound brush  wave=noise note=A9 volume=24 attack=0 decay=45 sustain=0 pan=-30
+
+sound pop    wave=square duty=25 notes=C5,G5,C6 step=55 length=170 decay=160 sustain=40 release=120 volume=50 echo=40
+sound done   wave=square duty=25 notes=C5,E5,G5,C6,E6,G6 step=80 length=560 sustain=70 release=300 volume=52 echo=45
+sound change wave=triangle notes=E5,B5 step=50 length=100 volume=50
+
+song flight tempo=96
+bell:   E5 . . G5 . . B5 . . . A5 . G5 . . . | D5 . . F#5 . . A5 . . . G5 . F#5 . . .
+bell:   C5 . . E5 . . G5 . . . B5 . A5 . . . | G5 . . F#5 . . D5 . . . . . . . . .
+soft:   G4 - - - - - - - - - - - - - - . | F#4 - - - - - - - - - - - - - - .
+soft:   E4 - - - - - - - - - - - - - - . | F#4 - - - - - - - - - - - - - - .
+soft#2: B4 - - - - - - - - - - - - - - . | A4 - - - - - - - - - - - - - - .
+soft#2: G4 - - - - - - - - - - - - - - . | A4 - - - - - - - - - - - - - - .
+bass:   E2 - - . . . E2 . B2 - - . . . . . | D2 - - . . . D2 . A2 - - . . . . .
+bass:   C2 - - . . . C2 . G2 - - . . . . . | D2 - - . . . D2 . A2 - - . F#2 - - .
+brush:  x . . x . . x . . . x . x . . .

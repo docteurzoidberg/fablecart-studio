@@ -1,0 +1,3 @@
+# The country from the side. The console holds 1024 images: this file and the next one take turns.
+sheet near    file=assets/sheets/near.png    size=16x16
+sheet front   file=assets/sheets/front.png   size=16x16

@@ -1,0 +1,4 @@
+# Made when an example is played or tried. A game has its own .gitignore.
+/examples/*/dist/
+/examples/*/out/
+/examples/*/target/

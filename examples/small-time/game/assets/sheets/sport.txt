@@ -1,0 +1,26 @@
+# Seen from above and facing up, painted in blue: h dark, i middle, j light. The other paints are `colors` lines.
+....111111....
+..11iiiiii11..
+.1diijjjjiid1.
+.1dij7777jid1.
+.1iij7777jii1.
+.1iij7777jii1.
+.1ihj7777jhi1.
+.1ihj7777jhi1.
+11iii7777iii11
+.1hhhhhhhhhh1.
+.1qqqqqqqqqq1.
+.1qrrqqqqrrq1.
+.1qhqqqqqqhq1.
+.1qij7777jiq1.
+.1qij7777jiq1.
+.1hij7777jih1.
+.1ihqqqqqqhi1.
+.1ihhhhhhhhi1.
+.1ih1h11h1hi1.
+.1iih1hh1hii1.
+.1iii7777iii1.
+.199i7777i991.
+11111111111111
+1iiii7777iiii1
+11111111111111

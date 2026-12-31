@@ -1,0 +1,2 @@
+# The country from above, for the two other views.
+sheet land    file=assets/sheets/land.png    size=16x16

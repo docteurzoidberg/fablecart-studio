@@ -1,0 +1,10 @@
+# down to the first balloon, then a wide turn over the island
+10-55 up
+150-260 right+a
+200-230 down
+261 b
+300-420 left+a
+421 b
+430-520 up+a
+560-640 right
+700 b

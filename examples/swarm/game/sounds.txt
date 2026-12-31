@@ -1,0 +1,27 @@
+# Sounds and song of the swarm.
+echo delay=220 feedback=45 volume=55
+
+sound arp   wave=square duty=25 volume=48 attack=2 decay=110 sustain=15 release=80 echo=40 pan=25
+sound arp2  wave=square duty=12 volume=36 attack=2 decay=90 sustain=10 release=60 echo=40 pan=-35
+sound bass  wave=saw volume=50 attack=4 decay=180 sustain=45 release=60
+sound air   wave=triangle volume=44 attack=300 decay=500 sustain=80 release=700 length=hold echo=30
+sound kick  wave=triangle note=C3 slide=-250 volume=80 attack=0 decay=120 sustain=0
+sound hat   wave=noise note=B9 volume=22 attack=0 decay=35 sustain=0
+sound clap  wave=noise note=C8 volume=36 attack=0 decay=120 sustain=0 echo=20
+
+sound change  wave=sine note=C4 slide=60 length=260 decay=260 sustain=50 release=150 volume=60 echo=50
+sound more    wave=triangle note=E5 length=40 volume=50
+sound less    wave=triangle note=A4 length=40 volume=50
+
+song swarm tempo=124
+arp:   D5 . A4 D5 . F5 . A4 D5 . A4 D5 . F5 A5 . | D5 . Bb4 D5 . F5 . Bb4 D5 . Bb4 D5 . F5 Bb5 .
+arp:   C5 . A4 C5 . F5 . A4 C5 . A4 C5 . F5 A5 . | C5 . G4 C5 . E5 . G4 C5 . G4 C5 . E5 G5 .
+arp2:  F4 A4 D5 A4 F4 A4 D5 A4 F4 A4 D5 A4 F4 A4 D5 A4 | F4 Bb4 D5 Bb4 F4 Bb4 D5 Bb4 F4 Bb4 D5 Bb4 F4 Bb4 D5 Bb4
+arp2:  F4 A4 C5 A4 F4 A4 C5 A4 F4 A4 C5 A4 F4 A4 C5 A4 | E4 G4 C5 G4 E4 G4 C5 G4 E4 G4 C5 G4 E4 G4 C5 G4
+bass:  D2 . . D2 . . D2 . D2 . . D2 . . D3 . | Bb1 . . Bb1 . . Bb1 . Bb1 . . Bb1 . . Bb2 .
+bass:  F2 . . F2 . . F2 . F2 . . F2 . . F3 . | C2 . . C2 . . C2 . C2 . . C2 . . C3 .
+air:   A4 - - - - - - - - - - - - - - . | Bb4 - - - - - - - - - - - - - - .
+air:   C5 - - - - - - - - - - - - - - . | G4 - - - - - - - - - - - - - - .
+kick:  x . . . x . . . x . . . x . . .
+hat:   . . x . . . x . . . x . . . x x
+clap:  . . . . x . . . . . . . x . . .

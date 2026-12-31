@@ -1,0 +1,22 @@
+# One drawing for the 512 sprites: the lists give it eight colors.
+palette night  000000
+palette night  back=8:0a0a18 0f0f24 141432 1b1a42 241f54 2e2466
+palette night  ink=2:f4f4f4 dim=8790b0 lit=ffd166
+palette night  c0=16:6a1238 c8284f ff6b7d ffd0cc
+palette night  c1=20:7a2c10 d8621c ffa040 ffe2a8
+palette night  c2=24:6a5410 c8a41c ffe34a fff8c0
+palette night  c3=28:1c5a24 38a03c 8be05a e0ffb0
+palette night  c4=32:0e5a5a 1ca89c 5ff0d0 d4fff0
+palette night  c5=36:14407a 2478d0 58b8ff d0ecff
+palette night  c6=40:3a2080 6c48d8 a888ff e6dcff
+palette night  c7=44:641a6a b83cb4 ff80e0 ffd8f4
+
+sheet gem   file=assets/sheets/gem.txt
+colors g0   1=16 2=17 3=18 4=19
+colors g1   1=20 2=21 3=22 4=23
+colors g2   1=24 2=25 3=26 4=27
+colors g3   1=28 2=29 3=30 4=31
+colors g4   1=32 2=33 3=34 4=35
+colors g5   1=36 2=37 3=38 4=39
+colors g6   1=40 2=41 3=42 4=43
+colors g7   1=44 2=45 3=46 4=47

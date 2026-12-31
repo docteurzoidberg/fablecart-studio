@@ -1,0 +1,10 @@
+# Saves of the players belong to this id: never change it, but remove it from a copy that becomes another game.
+id=6ufugte57hhvbtfv
+title=Airship
+author=Fablecart
+# One short sentence for sites and menus: what the player does.
+description=Scrolling planes, then planes that turn and grow, then a plane that becomes the ground.
+players=1
+# An image of sprites.txt.
+icon=side
+source=open

@@ -1,0 +1,13 @@
+# Plays with the mouse: a pad, the engine held while the mouse leaves it, then the button of the songs.
+5 mouse 160,215
+20-50 mouse 160,215 to 122,64
+60-62 click
+80-110 mouse 122,64 to 274,91
+120-260 click
+180-200 mouse 274,91 to 200,150
+280-310 mouse 200,150 to 280,10
+320 click
+# The arrows still choose when the mouse does not move.
+340-370 mouse 280,10 to 46,37
+380-381 right
+390 a

@@ -1,0 +1,10 @@
+# Lights of the police cars.
+# red
+99a11888
+99a11888
+99911888
+
+# blue
+hhh11jji
+hhh11jii
+hhh11iii

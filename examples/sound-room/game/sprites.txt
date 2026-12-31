@@ -1,0 +1,10 @@
+# The colors of the tracks have a dark twin, for the notes that are not heard yet.
+palette room  000000 black=14182b pad=2a3354 lit=ffd166 ink=f4f4f4 dim=8790b0 frame=ef476f roll=1c2238 line=262e4a
+palette room  t0=20:ff6b8a 8a3a52 t1=22:ffb04a 8a5f34 t2=24:58c8ff 2f6a8e t3=26:8be06a 4a7a40 t4=28:c08bff 664c8c
+palette room  t5=30:ffe36a 8a7a40 t6=32:5fe0c0 357a6c t7=34:ff8ad0 8a4a74
+
+sheet note  file=assets/sheets/note.txt
+
+# The hand of the mouse, over what can be pressed. Its finger is the point that counts.
+sheet cursors       file=assets/sheets/cursors.txt
+image cursors.hand  frame=0

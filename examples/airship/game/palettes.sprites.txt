@@ -1,0 +1,19 @@
+# Written by make_art.py.
+palette day    0=000000 ink=1:10131f f8f8f4 ffd166 sea=6:1f5fa8 2a78c0 3f98d4 7cc8e8 d8f4fa sand=11:c8a868 dcc488 f0dcaa grass=16:3f8a3e 52a046 68b450 88c860 wood=21:1a4632 24603a 2f7840 48944a field=26:b08c3c d0ac4c e8cc6c 7a5a3a 926e46 trunk=31:3a2622 5e4030 rock=36:56648a 7486aa 9cb0cc c4d4e4 ffffff red=41:5c1a30 942838 cc3c40 ee6a58 ffb09a cream=46:8a7260 b89c80 e0c8a0 f8ecc8 fffcf0 metal=51:343c54 5a6684 90a0b8 ccd8e4 roof=56:6a2a34 a04038 c85c40 e08458 wall=61:a89484 d4c4ac f4ecd8 cloud=66:b8cce4 dcE8f4 fbfdff
+palette day    sky=80:2c72cc 3276cd 377acf 3d7ed0 4382d2 4886d3 4e8ad5 548ed6 5993d7 5f97d9 659bda 6a9fdc 70a3dd 76a7de 7babe0 81afe1 87b3e3 8db7e4 92bbe6 98bfe7 9ec3e8 a3c7ea a9cbeb afcfed b4d4ee bad8ef c0dcf1 c5e0f2 cbe4f4 d1e8f5 d6ecf7 dcf0f8
+palette mist   0=f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc
+palette mist   16=f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc
+palette mist   32=f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc
+palette mist   48=f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc
+palette mist   64=f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc
+palette mist   80=f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc
+palette mist   96=f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc
+palette mist   112=f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc
+palette mist   128=f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc
+palette mist   144=f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc
+palette mist   160=f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc
+palette mist   176=f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc
+palette mist   192=f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc
+palette mist   208=f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc
+palette mist   224=f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc
+palette mist   240=f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc f4f8fc

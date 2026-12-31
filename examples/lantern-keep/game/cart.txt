@@ -1,0 +1,14 @@
+# Saves of the players belong to this id: never change it, but remove it from a copy that becomes another game.
+id=eibgz2qrs2xuzctx
+title=Lantern Keep
+author=Claude
+# One short sentence for sites and menus: what the player does.
+description=Light the lanterns of six levels before the ghosts catch you, alone or with a friend.
+# 1 to 4.
+players=2
+# An image of sprites.txt, such as hero:4 or hero.jump, or a PNG file.
+icon=lantern.lit
+# A PNG file of 320x240 for the page of the game, such as cover.png.
+cover=cover.png
+# hidden, or open to let anyone read the TypeScript of the published game.
+source=hidden

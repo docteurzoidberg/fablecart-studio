@@ -1,0 +1,8 @@
+# After solo_victory, the progress is found again. Then: pause, lose level 6, try again, lose, go back to the title.
+# fablecart run --inputs tests/lose_and_retry.inputs --frames 2000 --start-save out/solo.save
+100 a
+190 start
+230 start
+1000 a
+1040-1100 right
+1700 b

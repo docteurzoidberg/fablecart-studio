@@ -1,0 +1,55 @@
+echo delay=230 feedback=30 volume=40
+
+sound shot    wave=square duty=25 note=A5 slide=-190 length=55 volume=26 attack=0 decay=60 sustain=0 release=10 priority=2
+sound hit     wave=noise note=G7 slide=-80 length=30 volume=34 attack=0 decay=45 sustain=0 release=10 priority=4
+sound boom    wave=noise note=E5 slide=-60 length=180 decay=300 release=200 volume=66 priority=6
+sound crumble wave=noise notes=C6,F5,A5,D5,G4 step=55 length=275 decay=90 sustain=40 release=120 volume=36 priority=5
+sound blast   wave=noise note=G4 slide=-22 length=900 decay=1100 sustain=30 release=700 volume=80 priority=8 echo=30
+sound thump   wave=sine note=C3 slide=-40 length=260 attack=0 decay=300 sustain=0 volume=80 priority=6
+sound hurt    wave=saw note=G3 slide=-70 length=240 attack=0 decay=260 sustain=0 volume=72 priority=8
+sound zap     wave=square duty=12 note=E4 slide=60 length=80 decay=90 sustain=0 volume=26 priority=3
+sound pickup  wave=square duty=50 notes=C5,E5,G5,C6 step=55 length=240 volume=50 echo=40 priority=7
+sound start   wave=square duty=25 notes=A4,E5,A5 step=80 length=260 volume=52 echo=40 priority=8
+sound alarm   wave=square duty=50 notes=A4,D#4,A4,D#4 step=160 length=640 volume=40 priority=7
+
+sound lead    wave=square duty=25 volume=36 decay=160 sustain=50 release=90 echo=30 length=hold
+sound pad     wave=saw volume=25 attack=20 decay=300 sustain=55 release=120 length=hold
+sound bass    wave=triangle volume=62 attack=1 decay=160 sustain=45 release=40 length=hold
+sound kick    wave=triangle note=C3 slide=-250 volume=66 attack=0 decay=110 sustain=0
+sound snare   wave=noise note=C7 volume=34 attack=0 decay=110 sustain=0
+sound hat     wave=noise note=B9 volume=25 attack=0 decay=35 sustain=0
+
+song title tempo=112
+lead: A4 - - - E5 - - - D5 - C5 - B4 - - - | C5 - - - G4 - - - A4 - - - - - - - | F4 - - - C5 - - - B4 - A4 - G4 - - - | E4 - - - G#4 - - - B4 - - - - - - -
+pad:  A3 - - - - - - - - - - - - - - - | C4 - - - - - - - - - - - - - - - | F3 - - - - - - - - - - - - - - - | E3 - - - - - - - - - - - - - - -
+bass: A2 . . A2 . . A2 . A2 . . A2 . . E2 . | C3 . . C3 . . C3 . A2 . . A2 . . A2 . | F2 . . F2 . . F2 . F2 . . F2 . . C3 . | E2 . . E2 . . E2 . E2 . . E2 . . G#2 .
+hat:  . . x . . . x . . . x . . . x .
+
+song flight tempo=148
+lead: A4 . A4 C5 - . E5 - - . D5 - C5 - D5 - | E5 - - - . . C5 . A4 - - - . . G4 . | F4 . F4 A4 - . C5 - - . B4 - A4 - G4 - | A4 - B4 - C5 - D5 - E5 - - - - . . .
+lead: A5 - - G5 - - E5 - - - D5 - E5 - - . | G5 - - E5 - - C5 - - - A4 - C5 - - . | F5 - - E5 - - C5 - - - A4 - C5 - D5 - | E5 - - - B4 - - - G#4 - B4 - E5 - - .
+bass: A2 . A2 A3 . A2 A3 . A2 . A2 A3 . A2 A3 . | C3 . C3 C4 . C3 C4 . A2 . A2 A3 . A2 A3 . | F2 . F2 F3 . F2 F3 . F2 . F2 F3 . F2 F3 . | G2 . G2 G3 . G2 G3 . E2 . E2 E3 . E2 E3 .
+kick: x . . . x . . . x . . . x . . .
+snare: . . . . x . . . . . . . x . . x
+hat:  . . x . . . x . . . x . . . x x
+
+song boss tempo=160
+lead: E5 . E5 . F5 - E5 . D#5 . E5 . B4 - - . | E5 . E5 . G5 - F#5 . F5 . E5 . C5 - - . | E5 . E5 . F5 - E5 . D#5 . E5 . B4 - - . | C5 - B4 - A#4 - B4 - D#5 - - - F#5 - - .
+bass: E2 E2 . E2 E3 . E2 . E2 E2 . E2 F2 . D#2 . | E2 E2 . E2 E3 . E2 . C3 C3 . C3 C3 . B2 . | E2 E2 . E2 E3 . E2 . E2 E2 . E2 F2 . D#2 . | C3 . C3 . A#2 . A#2 . B2 . B2 . B2 . B2 .
+kick: x . x . x . . . x . x . x . . .
+snare: . . . . x . . . . . . . x . x x
+hat:  x . x . x . x .
+
+song clear tempo=140
+lead: C5 . C5 E5 - G5 - . E5 . G5 - C6 - - - | - - - . . . . . . . . . . . . .
+bass: C3 . C3 . E3 . G3 . C3 . G2 . C3 - - - | - - - . . . . . . . . . . . . .
+
+song over tempo=90
+lead: E5 - - D5 - - C5 - B4 - - - A4 - - - | - - - - - - - - . . . . . . . .
+bass: A2 - - - F2 - - - E2 - - - A2 - - - | - - - - - - - - . . . . . . . .
+
+song victory tempo=132
+lead: C5 - E5 . G5 - - - A5 - G5 . E5 - - - | F5 - A5 . C6 - - - B5 - A5 . G5 - - - | E5 - G5 . C6 - - - A5 - F5 . D5 - - - | C5 - E5 . D5 - B4 - C5 - - - - - - .
+bass: C3 . C3 . C3 . C3 . A2 . A2 . A2 . A2 . | F2 . F2 . F2 . F2 . G2 . G2 . G2 . G2 . | C3 . C3 . C3 . C3 . D3 . D3 . D3 . D3 . | G2 . G2 . G2 . G2 . C3 - - - - - - .
+kick: x . . . x . . . x . . . x . . .
+hat:  . . x . . . x . . . x . . . x x

@@ -1,0 +1,7 @@
+# Colors of the sky, the balloons and the texts. The library gives those of the ground: see textures.sprites.txt.
+palette day  black=1:101018 white=f4f4f4 red=d83a4a yellow=ffd24a dark=a02030
+palette day  gray=9a9aad
+
+sheet things          file=assets/sheets/things.txt
+image things.balloon  frame=0
+image things.plane    frame=1

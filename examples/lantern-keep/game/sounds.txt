@@ -1,0 +1,95 @@
+# Every sound and every song of Lantern Keep. AGENTS.md describes this format.
+
+echo delay=260 feedback=35 volume=45
+
+# ---------------------------------------------------------------- Effects
+
+sound jump     wave=square duty=25 note=C4 slide=60 length=110 decay=120 sustain=30 release=40 volume=38
+sound land     wave=noise note=C4 length=30 decay=50 sustain=0 volume=30
+sound lantern  wave=triangle notes=D5,A5,D6,F6 step=60 length=300 decay=300 sustain=50 release=350 echo=45 volume=64 priority=7
+sound ember    wave=square duty=25 notes=A5,E6 step=60 length=180 decay=150 release=120 echo=25 volume=45 priority=6
+sound flash    wave=noise note=C7 slide=-90 length=160 decay=220 release=200 echo=20 volume=60 priority=6
+sound nothing  wave=square duty=12 note=E3 length=40 decay=40 sustain=0 volume=30
+sound hurt     wave=saw note=A4 slide=-90 length=180 decay=200 release=80 volume=60 priority=8
+sound fall     wave=square duty=50 notes=A4,F4,D4,A3 step=110 length=480 decay=400 release=200 echo=30 volume=60 priority=9
+sound join     wave=square duty=25 notes=D5,F#5,A5,D6 step=70 length=320 decay=250 release=200 echo=20 volume=50 priority=7
+sound door     wave=triangle note=D3 slide=-16 length=420 decay=450 release=250 volume=62 priority=7
+sound select   wave=square duty=25 note=A5 length=50 decay=60 release=40 volume=40
+sound bat      wave=square duty=12 notes=E7,C7,E7 step=40 length=130 decay=90 volume=25
+sound breath   wave=noise note=C6 slide=12 attack=300 length=900 decay=400 sustain=70 release=300 volume=55 priority=6
+sound blownout wave=noise note=C6 slide=-60 length=260 decay=300 release=250 volume=65 priority=8
+
+# ---------------------------------------------------------------- Instruments
+
+sound bell     wave=sine volume=52 attack=2 decay=320 sustain=30 release=350 echo=45 length=hold
+sound box      wave=triangle volume=50 attack=2 decay=180 sustain=25 release=180 echo=30 length=hold
+sound lead     wave=square duty=25 volume=30 attack=6 decay=200 sustain=50 release=120 echo=30 vibrato=15 length=hold
+sound choir    wave=saw volume=16 attack=120 decay=300 sustain=70 release=300 echo=40 length=hold
+sound bass     wave=triangle volume=62 decay=220 sustain=50 release=60 length=hold
+sound tick     wave=noise note=B9 volume=14 attack=0 decay=30 sustain=0
+sound brush    wave=noise note=C7 volume=20 attack=0 decay=80 sustain=0
+sound drum     wave=triangle note=A2 slide=-120 volume=66 attack=0 decay=130 sustain=0
+
+# ---------------------------------------------------------------- Songs
+
+# The title: a music box in an empty castle.
+song title tempo=88
+bell: D5 - - - A4 - - - F5 - - - E5 - - - | D5 - - - - - A4 - Bb4 - - - A4 - - - | G4 - - - Bb4 - - - D5 - - - G5 - - - | F5 - - - E5 - - - C#5 - - - - - - -
+bell: D5 - - - A4 - - - F5 - - - A5 - - - | G5 - - - F5 - - - E5 - - - C5 - - - | Bb4 - - - D5 - - - C#5 - - - E5 - - - | D5 - - - - - - - . . . . . . . .
+box:  D4 . F4 . A4 . F4 . D4 . F4 . A4 . F4 . | Bb3 . D4 . F4 . D4 . Bb3 . D4 . F4 . D4 . | G3 . Bb3 . D4 . Bb3 . G3 . Bb3 . D4 . Bb3 . | A3 . C#4 . E4 . C#4 . A3 . C#4 . E4 . G4 .
+box:  D4 . F4 . A4 . F4 . D4 . F4 . A4 . F4 . | C4 . E4 . G4 . E4 . C4 . E4 . G4 . E4 . | G3 . Bb3 . D4 . Bb3 . A3 . C#4 . E4 . C#4 . | D4 . F4 . A4 . F4 . D4 - - - . . . .
+bass: D2 - - - - - - - - - - - . . . . | Bb1 - - - - - - - - - - - . . . . | G2 - - - - - - - - - - - . . . . | A2 - - - - - - - - - - - . . . .
+bass: D2 - - - - - - - - - - - . . . . | C2 - - - - - - - - - - - . . . . | G2 - - - - - - - A2 - - - - - - - | D2 - - - - - - - - - - - . . . .
+
+# The gatehouse, the hall and the library: small steps in the dark.
+song castle tempo=112
+box:  D5 - . F5 . A5 - . G5 . F5 . E5 . F5 . | D5 - - - . . A4 . Bb4 - . D5 . . . . | G4 . Bb4 . D5 - . F5 . E5 . D5 . C#5 . . | E5 - - - C#5 - . . A4 - - - . . . .
+box:  D5 - . F5 . A5 - . D6 . C6 . A5 . F5 . | C6 - - A5 . F5 . . A5 - - - . . . . | Bb5 . A5 . G5 - . . E5 . F5 . G5 . E5 . | D5 - - - . . A4 . D5 - - - . . . .
+lead: . . . . . . . . . . . . . . . . | F4 - - - - - - - D4 - - - . . . . | . . . . . . . . . . . . . . . . | A4 - - - - - - - G4 - - - E4 - - -
+lead: F4 - - - - - - - . . . . . . . . | F4 - - - - - - - C4 - - - . . . . | G4 - - - - - - - A4 - - - - - - - | F4 - - - - - - - . . . . . . . .
+bass: D3 . . D3 . . D3 . A2 . . A2 . . A2 . | Bb2 . . Bb2 . . Bb2 . F2 . . F2 . . F2 . | G2 . . G2 . . G2 . D3 . . D3 . . D3 . | A2 . . A2 . . A2 . E2 . . E2 . . E2 .
+bass: D3 . . D3 . . D3 . A2 . . A2 . . A2 . | F2 . . F2 . . F2 . C3 . . C3 . . C3 . | G2 . . G2 . . G2 . A2 . . A2 . . A2 . | D3 . . D3 . . A2 . D2 - - - . . . .
+tick:  . . x . . . x . . . x . . . x x
+brush: . . . . x . . . . . . . x . . .
+
+# The tower: the same steps, higher and faster, with a bell.
+song tower tempo=126
+box:  A4 . C5 . E5 . C5 . A4 . C5 . E5 . C5 . | F4 . A4 . C5 . A4 . F4 . A4 . C5 . A4 . | D4 . F4 . A4 . F4 . D4 . F4 . A4 . F4 . | E4 . G#4 . B4 . G#4 . E4 . G#4 . B4 . D5 .
+bell: A5 - - - - - - - E5 - - - - - - - | F5 - - - - - - - C5 - - - - - - - | D5 - - - F5 - - - A5 - - - - - - - | G#5 - - - - - - - B5 - - - - - - -
+bell: C6 - - - - - - - A5 - - - - - - - | A5 - - - G5 - - - F5 - - - - - - - | F5 - - - E5 - - - D5 - - - - - - - | E5 - - - - - - - - - - - . . . .
+bass: A2 . . . A2 . A2 . . . A2 . A2 . . . | F2 . . . F2 . F2 . . . F2 . F2 . . . | D2 . . . D2 . D2 . . . D2 . D2 . . . | E2 . . . E2 . E2 . . . E2 . E2 . . .
+tick:  x . x . x . x . x . x . x . x x
+drum:  x . . . . . . . x . . . . . . .
+
+# The throne room: the king is awake.
+song throne tempo=144
+lead: D4 . D4 F4 . D4 . G#4 . G4 . F4 . D4 . . | D4 . D4 F4 . D4 . A4 . G#4 . G4 . F4 . . | Bb3 . Bb3 D4 . Bb3 . F4 . E4 . D4 . Bb3 . . | A3 . A3 C#4 . E4 . G4 . F4 . E4 . C#4 . .
+box:  . . . . . . . . . . . . . . . . | . . . . . . . . . . . . A5 . D6 . | . . . . . . . . . . . . . . . . | . . . . . . . . E5 . G5 . Bb5 . C#6 .
+box:  D6 - - - A5 - - - F5 - - - A5 - - - | G#5 - - - - - - - F5 - - - - - - - | Bb5 - - - F5 - - - D5 - - - F5 - - - | E5 - - - G5 - - - C#5 - - - - - - -
+choir: D4 - - - - - - - - - - - - - - - | D4 - - - - - - - - - - - - - - - | Bb3 - - - - - - - - - - - - - - - | C#4 - - - - - - - - - - - - - - -
+choir#2: A4 - - - - - - - - - - - - - - - | G#4 - - - - - - - - - - - - - - - | F4 - - - - - - - - - - - - - - - | G4 - - - - - - - - - - - - - - -
+bass: D2 . D2 . D3 . D2 . D2 . D2 . D3 . D2 . | D2 . D2 . D3 . D2 . D2 . D2 . D3 . D2 . | Bb1 . Bb1 . Bb2 . Bb1 . Bb1 . Bb1 . Bb2 . Bb1 . | A1 . A1 . A2 . A1 . A1 . A1 . A2 . C#2 .
+drum:  x . . . . . x . x . . . . . . .
+brush: . . . . x . . . . . . . x . . x
+tick:  x . x . x . x . x . x . x . x .
+
+# All the lanterns are lit.
+song victory tempo=132
+lead: D5 . D5 D5 . F#5 . A5 - - G5 . F#5 . A5 . | D6 - - - - - - - . . . . . . . .
+box:  F#4 . F#4 F#4 . A4 . D5 - - B4 . A4 . C#5 . | D5 . A5 . F#5 . A5 . D6 - - - . . . .
+bass: D3 - - - . . D3 - G2 - - - A2 - - - | D3 - - - A2 - - - D2 - - - . . . .
+
+# The last heart is gone.
+song lost tempo=92
+bell: A4 - - - F4 - - - E4 - - - C#4 - - - | D4 - - - - - - - - - - - . . . .
+bass: D3 - - - Bb2 - - - G2 - - - A2 - - - | D2 - - - - - - - - - - - . . . .
+
+# The dawn: the tune of the title, in the light.
+song dawn tempo=96
+bell: D5 - - - A4 - - - F#5 - - - E5 - - - | D5 - - - - - A4 - B4 - - - A4 - - - | G4 - - - B4 - - - D5 - - - G5 - - - | F#5 - - - E5 - - - C#5 - - - A4 - - -
+bell: D5 - - - A4 - - - F#5 - - - A5 - - - | B5 - - - A5 - - - F#5 - - - D5 - - - | G5 - - - F#5 - - - E5 - - - C#5 - - - | D5 - - - - - - - - - - - . . . .
+box:  D4 . F#4 . A4 . F#4 . D4 . F#4 . A4 . F#4 . | B3 . D4 . F#4 . D4 . B3 . D4 . F#4 . D4 . | G3 . B3 . D4 . B3 . G3 . B3 . D4 . B3 . | A3 . C#4 . E4 . C#4 . A3 . C#4 . E4 . G4 .
+box:  D4 . F#4 . A4 . F#4 . D4 . F#4 . A4 . F#4 . | B3 . D4 . F#4 . D4 . B3 . D4 . F#4 . D4 . | G3 . B3 . D4 . B3 . A3 . C#4 . E4 . C#4 . | D4 . F#4 . A4 . F#4 . D4 - - - . . . .
+bass: D2 - - - - - - - A2 - - - - - - - | B1 - - - - - - - F#2 - - - - - - - | G2 - - - - - - - D2 - - - - - - - | A2 - - - - - - - E2 - - - - - - -
+bass: D2 - - - - - - - A2 - - - - - - - | B1 - - - - - - - F#2 - - - - - - - | G2 - - - - - - - A2 - - - - - - - | D2 - - - - - - - - - - - . . . .
+tick: . . . . x . . . . . . . x . . .

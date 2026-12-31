@@ -1,0 +1,56 @@
+# Sounds and songs of the sound room.
+echo delay=273 feedback=42 volume=55
+
+# Instruments of the songs.
+sound lead  wave=square duty=25 volume=52 attack=4 decay=160 sustain=55 release=90 vibrato=12 echo=30 length=hold
+sound arp   wave=square duty=12 volume=30 decay=70 sustain=10 release=40 pan=45 echo=25
+sound bass  wave=triangle volume=72 decay=200 sustain=70 release=40
+sound hat   wave=noise note=B9 volume=26 attack=0 decay=35 sustain=0 pan=-35
+sound pad   wave=sine volume=40 attack=500 decay=400 sustain=80 release=900 echo=40 length=hold
+sound deep  wave=triangle volume=60 attack=10 decay=300 sustain=70 release=120 length=hold
+sound kick  sample=0 volume=78
+sound snare sample=1 volume=58
+sound pluck sample=2 volume=62 release=500 echo=55
+
+# Effects.
+sound coin      wave=square notes=B5,E6 step=70 length=280 decay=220 sustain=30 release=80 volume=55
+sound jump      wave=square duty=25 note=C4 slide=70 length=150 volume=55
+sound shoot     wave=saw note=A5 slide=-160 length=110 decay=110 sustain=20 volume=52
+sound hit       wave=noise note=C6 slide=-120 length=90 decay=120 sustain=10 volume=66
+sound explosion wave=noise note=C5 slide=-40 length=500 decay=700 sustain=20 release=400 volume=80 echo=30 priority=7
+sound power     wave=square notes=C5,E5,G5,C6,E6,G6 step=55 length=420 sustain=70 release=150 volume=50 echo=35
+sound alarm     wave=square duty=50 notes=A5,E5,A5,E5,A5,E5 step=120 length=700 sustain=80 volume=48 priority=8
+sound laser     wave=sine note=C7 slide=-90 vibrato=300 speed=30 length=350 decay=350 sustain=30 volume=60 echo=30
+sound organ     shape=08cffc84048bfb73037afa62026af950 note=C4 attack=30 length=500 release=250 volume=60 echo=40
+sound engine    wave=saw note=A1 attack=80 sustain=85 length=hold release=200 volume=58
+
+song theme tempo=148
+lead:    E5 - - - D5 - C5 - A4 - - - C5 - D5 - | C5 - - - A4 - - - . . A4 - C5 - D5 -
+lead:    E5 - - - G5 - E5 - D5 - C5 - D5 - E5 - | D5 - - - - - B4 - D5 - - - . . . .
+lead:    E5 - - - D5 - C5 - A4 - - - C5 - E5 - | A5! - - - G5 - F5 - E5 - - - C5 - D5 -
+lead:    E5 - D5 - B4 - D5 - G5 - - - F5 - D5 - | E5! - - - - - - - . . B4 - D5 - E5 -
+bass:    A2 . A2 A2 . A2 A3 . A2 . A2 A2 . A2 A3 . | F2 . F2 F2 . F2 F3 . F2 . F2 F2 . F2 F3 .
+bass:    C3 . C3 C3 . C3 C4 . C3 . C3 C3 . C3 C4 . | G2 . G2 G2 . G2 G3 . G2 . G2 G2 . G2 G3 .
+bass:    A2 . A2 A2 . A2 A3 . A2 . A2 A2 . A2 A3 . | F2 . F2 F2 . F2 F3 . F2 . F2 F2 . F2 F3 .
+bass:    G2 . G2 G2 . G2 G3 . G2 . G2 G2 . G2 G3 . | E2 . E2 E2 . E2 E3 . E2 . E2 E2 . E2 E3 .
+arp:     A4 C5 E5 C5 A4 C5 E5 C5 A4 C5 E5 C5 A4 C5 E5 C5 | A4 C5 F5 C5 A4 C5 F5 C5 A4 C5 F5 C5 A4 C5 F5 C5
+arp:     G4 C5 E5 C5 G4 C5 E5 C5 G4 C5 E5 C5 G4 C5 E5 C5 | G4 B4 D5 B4 G4 B4 D5 B4 G4 B4 D5 B4 G4 B4 D5 B4
+arp:     A4 C5 E5 C5 A4 C5 E5 C5 A4 C5 E5 C5 A4 C5 E5 C5 | A4 C5 F5 C5 A4 C5 F5 C5 A4 C5 F5 C5 A4 C5 F5 C5
+arp:     G4 B4 D5 B4 G4 B4 D5 B4 G4 B4 D5 B4 G4 B4 D5 B4 | G#4 B4 E5 B4 G#4 B4 E5 B4 G#4 B4 E5 B4 G#4 B4 E5 B4
+kick:    x . . . x . . . x . . . x . . . | x . . . x . . . x . . . x . x .
+snare:   . . . . x . . . . . . . x . . . | . . . . x . . . . . . . x . . x
+hat:     x . x! . x . x! . x . x! . x . x! .
+
+song calm tempo=88
+pluck:   D5 . A4 . F#4 . A4 . E5 . A4 . F#4 . A4 . | F#5 . D5 . B4 . D5 . A4 . F#4 . B4 . D5 .
+pluck:   B4 . G4 . D4 . G4 . D5 . B4 . G4 . B4 . | C#5 . A4 . E4 . A4 . E5 . C#5 . A4 . . .
+pad:     D4 - - - - - - - - - - - - - - - | B3 - - - - - - - - - - - - - - -
+pad:     G3 - - - - - - - - - - - - - - - | A3 - - - - - - - - - - - - - - -
+pad#2:   F#4 - - - - - - - - - - - - - - - | D4 - - - - - - - - - - - - - - -
+pad#2:   B3 - - - - - - - - - - - - - - - | C#4 - - - - - - - - - - - - - - -
+pad#3:   A4 - - - - - - - - - - - - - - - | F#4 - - - - - - - - - - - - - - -
+pad#3:   D4 - - - - - - - - - - - - - - - | E4 - - - - - - - - - - - - - - -
+deep:    D2 - - - - - - . D2 - - - A2 - - . | B1 - - - - - - . B1 - - - F#2 - - .
+deep:    G1 - - - - - - . G1 - - - D2 - - . | A1 - - - - - - . A1 - - - E2 - - .
+kick:    x . . . . . . . x . . . . . . .
+hat:     . . . . x . . . . . . . x . . .
