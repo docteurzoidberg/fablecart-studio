@@ -8,3 +8,4 @@ players=1
 # An image of sprites.txt.
 icon=ship
 source=open
+category=demo

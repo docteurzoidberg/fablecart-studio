@@ -8,3 +8,4 @@ players=1
 # An image of sprites.txt.
 icon=things.balloon
 source=open
+category=demo

@@ -1,0 +1,20 @@
+# Saves of the players belong to this id: never change it, but remove it from a copy that becomes another game.
+id=x39yd9v8pqr3kjt3
+title=Cat Burglar
+author=Claude
+# One short sentence for sites and menus: what the player does.
+description=Steal every fish of six markets for your kittens, out of the sight of the merchants.
+# 1 to 4.
+players=1
+# Frames per second: 60, or 30 for twice the work in each one.
+fps=60
+# yes when the game reads the mouse.
+mouse=no
+# yes while you look for a mistake: log() writes nothing without it. Back to no before publishing.
+debug=no
+# An image of sprites.txt, such as hero:4 or hero.jump, or a PNG file.
+icon=cat:3
+# A PNG file of 320x240 for the page of the game, such as cover.png.
+cover=cover.png
+# hidden, or open to let anyone read the TypeScript of the published game.
+source=hidden

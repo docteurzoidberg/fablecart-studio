@@ -41,6 +41,7 @@ Read the closest one before you write something that you never did here. All are
 | `examples/sound-room` | sounds, songs, samples, echo, and the mouse |
 | `examples/voxel-flight` | the voxel library: landscape, textures, things placed in it |
 | `examples/lantern-keep` | platforms, levels drawn as text, light and darkness, two players, a robot that proves that the game can be won |
+| `examples/cat-burglar` | stealth: what each person sees, drawn on the ground, noises that attract, pursuits, a level per map, stars and progress that are saved |
 | `examples/small-time` | a big map, vehicles, crowds and pursuits that stay light, missions, menus |
 | `examples/voxel-strike` | **in Rust**: models made of cubes, stages, bosses, explosions |
 

@@ -1,0 +1,108 @@
+# Every picture of Cat Burglar. The drawings are in assets/sheets/, the levels in assets/maps/.
+# assets/sheets/world.txt and letters.txt are made by art/make_sheets.py.
+
+# ---------------------------------------------------------------- Colors
+#
+#               0      1      2      3      4      5      6      7      8      9      a      b      c
+palette day     000000 1b1726 fff4e0 cfcadb 938ca8 5d5673 ffb862 f28430 b04a26 f8d0a2 cc8a66 7a4a32 4a2b2c
+#               d      e      f      g      h      i      j      k      l      m      n      o      p
+palette day     c8935a 9c653c e04448 942842 74c8ee 3c7cd4 2a4690 a2da60 4f9f50 2c654c ffd94e dc9a2c f69cb4
+#               q      r      s=28   t=29   u      v      w      x      y      z
+palette day     eafaff b0def0 3a86c8 5ea8dc 8884a6 c6c4dc b8543e 716c94 d6764e ecd6b0
+# What is behind the stones: the ground, then what the merchants see when they are calm, wary and angry.
+palette day     ground=40:aaa8c6 calm=ffe681 wary=ffb03e angry=ff6e5e
+# The texts and the bar at the top: the same at any hour.
+palette day     bar=44:1b1726 white=fff4e0 yellow=ffd94e grey=a49cbc red=ff5a5a green=9be05e dark=3a3450
+
+palette morning from=day tint=ffeee4 1=1b1726 ground=b4a6bc calm=ffe681 wary=ffb03e angry=ff6e5e white=fff4e0 yellow=ffd94e grey=a49cbc red=ff5a5a green=9be05e dark=3a3450 bar=1b1726
+palette golden  from=day tint=ffdcb4 1=1b1726 6=ffb862 7=f28430 ground=b49c98 calm=fff08c wary=ffa83a angry=ff6458 white=fff4e0 yellow=ffd94e grey=a49cbc red=ff5a5a green=9be05e dark=3a3450 bar=1b1726
+palette dusk    from=day tint=c08cb0 1=1b1726 2=f8e4e0 6=ffb060 7=ee7c34 8=a84430 9=e8b498 23=ffd24c 24=d8902c 17=70c0ec 18=3c74c8 25=f090b0 26=e8f0ff 27=a0b4e0 ground=77618f calm=ffd46a wary=ff9434 angry=ff5a50 white=fff4e0 yellow=ffd94e grey=a49cbc red=ff5a5a green=9be05e dark=3a3450 bar=1b1726
+palette night   from=day tint=6470b4 1=120f22 2=dcdcf0 6=f8a85a 7=e07434 8=9c4030 9=c8a0a0 23=f0c850 24=c08838 17=6cc0ec 18=3c78c8 25=e88cb0 10=b87070 26=dcecff 27=7c9ed8 ground=39406e calm=f4d060 wary=ff9030 angry=f8504c white=fff4e0 yellow=ffd94e grey=a49cbc red=ff5a5a green=9be05e dark=3a3450 bar=120f22
+
+# Merchants: hat and shirt.
+colors  greens  15=18 16=19 18=21 19=22
+colors  reds    15=23 16=24 18=15 19=16 11=12
+colors  chef    15=2 16=4 18=4 19=5 11=8
+colors  golds   15=21 16=22 18=24 19=8 11=5
+# Kittens.
+colors  smoky   6=4
+colors  snowy   6=2 2=3
+colors  soot    6=5
+# Fish.
+colors  salmon  17=25 18=10 26=2
+colors  gold    17=23 18=24 26=2
+colors  missing all=dark
+colors  head    1=grey
+colors  flash   all=white
+colors  shade   all=33
+colors  redder  1=red 2=white 17=red
+
+# ---------------------------------------------------------------- Characters
+
+sheet cat             file=assets/sheets/cat.txt      size=16x16
+image cat.hidden      frame=7
+
+sheet merchant        file=assets/sheets/merchant.txt size=16x24
+
+sheet dog             file=assets/sheets/dog.txt      size=16x16
+anim  dog.sleep       frames=0,1  speed=2
+anim  dog.run         frames=2,3  speed=9
+
+sheet pigeon          file=assets/sheets/pigeon.txt   size=12x10
+anim  pigeon.peck     frames=0,0,1,0,1,1  speed=5
+anim  pigeon.fly      frames=2,3  speed=12
+
+# ---------------------------------------------------------------- Things
+
+sheet small           file=assets/sheets/small.txt
+image small.fish      frame=0
+image small.life      frame=1
+image small.kitten    frame=2
+image small.alert     frame=3
+image small.doubt     frame=4
+image small.star      frame=5
+image small.no_star   frame=6
+image small.arrow     frame=7
+image small.note      frame=8
+image small.dust      frame=9
+image small.spark     frame=10
+image small.sleepy    frame=11
+image small.feather   frame=12
+image small.box_back  frame=13
+image small.box_front frame=14
+image small.drop      frame=15
+
+font  letters         file=assets/sheets/letters.txt  size=12x16  chars="ABCDEFGHIJKLMNOPQRSTUVWXYZ!'"
+
+# ---------------------------------------------------------------- Market
+
+sheet world           file=assets/sheets/world.txt    size=16x16
+image world.stones    frame=0
+image world.shaded    frame=4
+image world.roof      frame=8
+image world.wall      frame=10
+image world.window    frame=11
+image world.door      frame=12
+image world.beam      frame=13
+image world.den       frame=14
+image world.fountain  frame=37
+image world.quay      frame=43
+
+# House, den, water, fountain, crate, barrel, plants.
+tiles world  "#"=8 "H"=14 "~"=41 "W"=37 "x"=34 "O"=35 "P"=36
+# Awnings: red, blue, green, yellow. world.ts gives them their ends.
+tiles world  "1"=16 "2"=19 "3"=22 "4"=25
+# What the stalls sell: oranges, apples, cabbages, bread, flowers, cheese, fish on ice, the golden tuna.
+tiles world  "o"=27 "p"=28 "v"=29 "k"=30 "w"=31 "y"=32 "F"=33 "G"=33
+# Marks that world.ts reads: start, cardboard box, dog, pigeons.
+tiles world  "S"=. "["=. "@"=. "*"=.
+# The walk of each merchant, in small letters, and the capital where they start. A capital alone stays there and looks around.
+tiles world  "a"=. "A"=. "b"=. "B"=. "c"=. "C"=. "d"=. "D"=. "e"=. "E"=.
+
+map   dockside        file=assets/maps/dockside.txt   sheet=world
+map   fishrow         file=assets/maps/fishrow.txt    sheet=world
+map   square          file=assets/maps/square.txt     sheet=world
+map   doglane         file=assets/maps/doglane.txt    sheet=world
+map   rush            file=assets/maps/rush.txt       sheet=world
+map   tuna            file=assets/maps/tuna.txt       sheet=world
+map   title           file=assets/maps/title.txt      sheet=world

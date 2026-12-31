@@ -1,0 +1,157 @@
+# Small things of various sizes: an empty line between two images.
+
+# 0 fish, facing left
+....11111....1.
+..11hhhhh111i1.
+.1hhhihihhiii1.
+1h1hihihhiii1..
+1hhhhihihhiii1.
+.1qqqqqqq11ii1.
+..1111111..11..
+
+# 1 head of the cat, for the lives
+1.....1
+171.171
+1777771
+1111111
+1n111n1
+.12p21.
+..111..
+
+# 2 kitten
+.1......1...
+161....161..
+1661111661..
+1666666661..
+1616666161..
+1616666161..
+1662pp2661..
+.12222221...
+.166666611..
+166222266161
+166222266661
+116111161161
+.11...11....
+
+# 3 exclamation
+.111111.
+.1ffff1.
+.1ffff1.
+.1ffff1.
+.1ffff1.
+..1ff1..
+..1111..
+..1ff1..
+..1ff1..
+..1111..
+
+# 4 question
+.111111.
+17777771
+17711771
+11111771
+..17771.
+..1771..
+..1111..
+..1771..
+..1771..
+..1111..
+
+# 5 star
+.....11.....
+....1nn1....
+....1nn1....
+11111nn11111
+1nnnnnnnnnn1
+.1nnnnnnnn1.
+..1nnnnnn1..
+..1nnnnnn1..
+.1nnnoonnn1.
+.1noo11oon1.
+.111....111.
+
+# 6 star missing
+.....11.....
+....1551....
+....1551....
+111115511111
+155555555551
+.1555555551.
+..15555551..
+..15555551..
+.1555555551.
+.1555115551.
+.111....111.
+
+# 7 arrow down
+...11111...
+...1nnn1...
+...1nnn1...
+1111nnn1111
+1nnnnnnnnn1
+.1nnnnnnn1.
+..1ooooo1..
+...1ooo1...
+....1o1....
+.....1.....
+
+# 8 note of a meow
+...1111.
+...12221
+...12112
+...121.1
+.11121..
+122221..
+122221..
+.1111...
+
+# 9 dust
+.33.
+3223
+3223
+.33.
+
+# 10 spark
+..n..
+..n..
+nn2nn
+..n..
+..n..
+
+# 11 letter z
+1111111
+1222221
+1111221
+.11211.
+112211.
+1222221
+1111111
+
+# 12 feather
+..23
+.23.
+234.
+4...
+
+# 13 cardboard box, back
+.11111111111111.
+1dddddddddddddd1
+1dbbbbbbbbbbbbd1
+1dbccccccccccbd1
+1dbccccccccccbd1
+1dbccccccccccbd1
+
+# 14 cardboard box, front
+1dbccccccccccbd1
+1111111111111111
+1ddddddeedddddd1
+1ddddddeedddddd1
+1ddddddeedddddd1
+1eeeeeeeeeeeeee1
+.11111111111111.
+
+# 15 drop of water
+.1.
+121
+1h1
+.1.

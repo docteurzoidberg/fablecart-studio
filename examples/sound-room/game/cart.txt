@@ -10,3 +10,4 @@ mouse=yes
 # An image of sprites.txt.
 icon=note
 source=open
+category=demo

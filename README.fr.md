@@ -65,6 +65,7 @@ Ton agent les lit pour apprendre. Tu peux y jouer en ligne, ou les transformer :
 | [Sound Room](https://docteurzoidberg.github.io/fablecart/play/?cart=../games/sound-room.wasm) | des sons et des musiques, à la souris |
 | [Voxel Flight](https://docteurzoidberg.github.io/fablecart/play/?cart=../games/voxel-flight.wasm) | un vol au-dessus d'une vallée de cubes |
 | [Lantern Keep](https://docteurzoidberg.github.io/fablecart/play/?cart=../games/lantern-keep.wasm) | un jeu de plateforme dans un château, seul ou à deux |
+| [Cat Burglar](https://docteurzoidberg.github.io/fablecart/play/?cart=../games/cat-burglar.wasm) | un chat vole des poissons à l'insu des marchands |
 | [Small Time](https://docteurzoidberg.github.io/fablecart/play/?cart=../games/small-time.wasm) | une ville, des voitures et la police |
 | [Voxel Strike](https://docteurzoidberg.github.io/fablecart/play/?cart=../games/voxel-strike.wasm) | un jeu de tir en relief, avec des boss |
 
