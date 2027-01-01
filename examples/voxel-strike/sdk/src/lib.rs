@@ -93,6 +93,8 @@ mod raw {
         pub fn text(bytes: *const u8, len: usize, x: i32, y: i32, color: i32);
         pub fn save(bytes: *const u8, len: usize) -> i32;
         pub fn load(bytes: *mut u8, len: usize) -> i32;
+        pub fn language(bytes: *mut u8, len: usize) -> i32;
+        pub fn button_name(button: i32, bytes: *mut u8, len: usize) -> i32;
         pub fn log(bytes: *const u8, len: usize);
         pub fn watch(name: *const u8, len: usize, value: f64);
         pub fn fail(bytes: *const u8, len: usize);
@@ -438,6 +440,41 @@ pub fn button_of(player: i32, button: Button) -> bool {
 #[track_caller]
 pub fn button_pressed_of(player: i32, button: Button) -> bool {
     raw::button_pressed(numbered(player, button)) != 0
+}
+
+/// What is written on this button, on what the player holds: "X" on a keyboard, "CROSS" on a PlayStation gamepad. 8 characters at most, in
+/// capitals. It changes when the player plugs a gamepad, so ask again each time the text is drawn. Never write the name of a key yourself. For texts
+/// only: the game must play the same whatever the name.
+pub fn button_name(button: Button) -> String {
+    short_text(|bytes, len| unsafe { raw::button_name(button as i32, bytes, len) })
+}
+
+/// The same for a player from 1 to 4.
+#[track_caller]
+pub fn button_name_of(player: i32, button: Button) -> String {
+    let button = numbered(player, button);
+    short_text(|bytes, len| unsafe { raw::button_name(button, bytes, len) })
+}
+
+/// The name of the four directions together, for a player from 1 to 4: "ARROWS" or "D-PAD".
+#[track_caller]
+pub fn cross_name(player: i32) -> String {
+    const CROSS: i32 = 14;
+    let left = numbered(player, Button::Left);
+    short_text(|bytes, len| unsafe { raw::button_name(left + CROSS, bytes, len) })
+}
+
+/// The language of the player among those of the line `languages=fr,en` of cart.txt, such as "fr": always one of them, the first one for a player who
+/// reads none. It does not change during the game. Without this line, an empty text.
+pub fn language() -> String {
+    short_text(|bytes, len| unsafe { raw::language(bytes, len) })
+}
+
+/// 8 characters for a button, 12 for a language.
+fn short_text(read: impl Fn(*mut u8, usize) -> i32) -> String {
+    let mut bytes = [0; 32];
+    let len = read(bytes.as_mut_ptr(), bytes.len());
+    String::from_utf8_lossy(&bytes[..len as usize]).into_owned()
 }
 
 #[track_caller]

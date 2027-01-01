@@ -1,6 +1,6 @@
 // The title screen: the castle in the night, with one lantern lit for each level already finished.
 
-import { frame, playMusic, playSound, watch } from "cart-sdk";
+import { buttonName, frame, playMusic, playSound, watch } from "cart-sdk";
 import { placeCamera, roomSprite } from "./camera.ts";
 import { bigCentered, outlined, startHud } from "./hud.ts";
 import { pressed } from "./input.ts";
@@ -81,15 +81,15 @@ function draw(age: number): void {
 function drawMenu(): void {
   const level = LEVELS[chosen]!;
   outlined("LIGHT EVERY LANTERN, BEWARE OF THE GHOSTS", LEFT, 38, GREY);
-  if (frame() % 60 < 44) outlined("PRESS A (KEY X) TO START", LEFT, 54, YELLOW);
+  if (frame() % 60 < 44) outlined(`PRESS ${buttonName("a")} TO START`, LEFT, 54, YELLOW);
   if (openedLevels() > 1) {
     outlined(`« LEVEL ${chosen + 1}: ${level.name} »`, LEFT, 66, WHITE);
     const best = bestTime(chosen) > 0 ? `BEST TIME ${clockText(bestTime(chosen))}   ` : "";
     outlined(`${best}EMBERS ${allEmbersFound()} OF ${ALL_EMBERS}`, LEFT, 76, GREY);
   }
-  outlined("ARROWS: WALK    DOWN: DROP", LEFT, 92, WHITE);
-  outlined("A (KEY X): JUMP    B (KEY C): FLASH", LEFT, 102, WHITE);
-  outlined(party.hasFriend ? "TWO KEEPERS TONIGHT!" : "A FRIEND? PRESS A ON THE SECOND GAMEPAD", LEFT, 118, GREEN);
+  outlined(`${buttonName("cross")}: WALK    DOWN: DROP`, LEFT, 92, WHITE);
+  outlined(`${buttonName("a")}: JUMP    ${buttonName("b")}: FLASH`, LEFT, 102, WHITE);
+  outlined(party.hasFriend ? "TWO KEEPERS TONIGHT!" : `A FRIEND? PRESS ${buttonName("a", 2)} ON THE SECOND GAMEPAD`, LEFT, 118, GREEN);
 }
 
 /** A keeper walks to and fro on the wall, behind the battlements. */

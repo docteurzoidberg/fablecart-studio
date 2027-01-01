@@ -1,6 +1,6 @@
 // 2D: a whole game in one short file. The ship moves, shoots and breaks rocks, which are only sprites.
 import {
-  WINDOW, button, buttonPressed, clear, color, drawTo, frame, load, loadSounds, loadSprites, playMusic, playSound, random, rect, save, sprite, stopMusic,
+  WINDOW, button, buttonName, buttonPressed, clear, color, drawTo, frame, load, loadSounds, loadSprites, playMusic, playSound, random, rect, save, sprite, stopMusic,
   text, usePalette, watch,
 } from "cart-sdk";
 
@@ -127,7 +127,8 @@ function draw(): void {
   if (lives > 0) return;
   if (score) text("GAME OVER", 106, 84, color("red"), { zoom: 3 });
   else text("ROCK SHOOTER", 88, 84, color("yellow"), { zoom: 3 });
-  text("ARROWS: MOVE    X: SHOOT    ENTER: PLAY", 82, 124, color("white"));
+  const help = `${buttonName("cross")}: MOVE    ${buttonName("a")}: SHOOT    ${buttonName("start")}: PLAY`;
+  text(help, 160 - help.length * 2, 124, color("white"));
 }
 
 export function update(): void {

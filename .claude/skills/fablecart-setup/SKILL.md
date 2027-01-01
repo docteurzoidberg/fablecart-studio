@@ -14,7 +14,8 @@ full, even when the player has the short command: that one is for them.
 | Windows, in PowerShell or in the shell of Git | `~/AppData/Local/Fablecart/current/fablecart.exe` |
 | Mac | `~/'Library/Application Support/Fablecart/current/fablecart'` |
 
-Talk to the player in their language, in simple words. They may not know what a terminal or a compiler is: say what will change on their computer, and ask one
+Talk to the player in their language, in simple words. Write it down in `games/PLAYER.md`, one line such as `Language: French (fr)`, before the first step: it is the one they write to you in. If you cannot
+tell, because they only typed a command or a word that many languages have, ask them first. An update of this folder never touches that file. They may not know what a terminal or a compiler is: say what will change on their computer, and ask one
 question at a time.
 
 ## Install
@@ -30,7 +31,7 @@ question at a time.
 
    To download, in a temporary folder:
    - From https://github.com/docteurzoidberg/fablecart/releases/latest take `SHA256SUMS` and the archive of this computer, `fablecart-VERSION-SYSTEM.tar.gz`. `SYSTEM` is `linux-x86_64`,
-     `linux-aarch64`, `windows-x86_64` (for Windows on ARM too), `macos-aarch64` (Apple processor) or `macos-x86_64` (Intel). `SHA256SUMS` gives the exact names, and each file is at
+     `linux-aarch64`, `windows-x86_64`, `windows-aarch64` (ARM processor), `macos-aarch64` (Apple processor) or `macos-x86_64` (Intel). `SHA256SUMS` gives the exact names, and each file is at
      `https://github.com/docteurzoidberg/fablecart/releases/latest/download/NAME`.
    - **Compare the SHA-256 of the archive with its line in `SHA256SUMS`. If they differ, install nothing**: download once more, and if it happens again, stop and tell the player. Let the
      computer compare, not your eyes. Each of these says yes or no:
@@ -40,7 +41,7 @@ question at a time.
      It proves that the file arrived whole. Where it comes from is the next line.
    - If `gh` is there and connected to an account, `gh attestation verify ARCHIVE --repo docteurzoidberg/fablecart` also proves that GitHub compiled it from the public sources: nothing written and the code 0 mean yes. If it says no,
      install nothing. Without `gh`, do not install it for this: say that only the fingerprint was checked.
-   - Decompress it with `tar -xzf`, which Windows has too, and run the program of the folder `fablecart` that comes out: `fablecart setup` (`fablecart.exe setup` on Windows). It copies itself to its
+   - Decompress it with `tar -xzf`, which Windows has too, and run the program of the folder `fablecart` that comes out: `fablecart setup` (`fablecart.exe setup` on Windows). A `warning` in its answer says that another archive is made for this processor: take that one. It copies itself to its
      place. Then remove the temporary folder.
 
    To compile: clone https://github.com/docteurzoidberg/fablecart at the tag of its latest version, in a folder outside of this repository, and run its `tools/build_here.sh`. It names everything that is

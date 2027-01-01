@@ -1,6 +1,6 @@
 // Colors: a picture painted once, when the demo starts. The day, the night, the water, the fire and the sun are only colors that change.
 import {
-  WINDOW, button, buttonPressed, clear, drawTo, frame, image, loadSounds, loadSprites, mixPalettes, planeTiles, playMusic, playSound, rect, setColor, setMap,
+  WINDOW, button, buttonName, buttonPressed, clear, drawTo, frame, image, loadSounds, loadSprites, mixPalettes, planeTiles, playMusic, playSound, rect, setColor, setMap,
   text, tuneSound, watch,
 } from "cart-sdk";
 import { FIRST, GRASS, LIGHT, PLACES, SKY, WATER, type Hour } from "./colors.ts";
@@ -105,7 +105,8 @@ export function update(): void {
   text(`${String(Math.floor(minutes / 60)).padStart(2, "0")}:${String(minutes % 60).padStart(2, "0")}`, 6, 6, WHITE, { zoom: 2 });
   text("PAINTED ONCE. ONLY THE COLORS CHANGE.", 6, 20, YELLOW);
   rect(0, 231, 320, 9, INK);
-  text(`LEFT, RIGHT: HOUR    X: ${still ? "GO ON" : "STOP"}    C: ${showPalette ? "HIDE" : "SEE"} THE 256 COLORS`, 62, 233, WHITE);
+  const help = `LEFT, RIGHT: HOUR    ${buttonName("a")}: ${still ? "GO ON" : "STOP"}    ${buttonName("b")}: ${showPalette ? "HIDE" : "SEE"} THE 256 COLORS`;
+  text(help, 160 - help.length * 2, 233, WHITE);
   watch("hour", Math.floor(hour));
   watch("still", still);
   watch("palette", showPalette);

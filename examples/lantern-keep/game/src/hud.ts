@@ -1,6 +1,6 @@
 // What is written over the room, on the plane WINDOW: hearts, lanterns, embers and messages.
 
-import { WINDOW, clear, drawTo, frame, image, rect, sprite, text } from "cart-sdk";
+import { WINDOW, buttonName, clear, drawTo, frame, image, rect, sprite, text } from "cart-sdk";
 import { SCREEN_HEIGHT, SCREEN_WIDTH, toScreen } from "./camera.ts";
 import { FLASH_REST, HEARTS } from "./keeper.ts";
 import type { Keeper } from "./keeper.ts";
@@ -46,7 +46,7 @@ export function bigCentered(message: string, y: number): void {
 
 export function drawHud(keepers: readonly Keeper[], lanterns: readonly Lantern[], embers: readonly Ember[]): void {
   for (const keeper of keepers) drawHearts(keeper, keeper.player === 1 ? 4 : SCREEN_WIDTH - 28);
-  if (!party.hasFriend) outlined("FRIEND: PRESS A", SCREEN_WIDTH - 64, 5, GREY);
+  if (!party.hasFriend) outlined(`FRIEND: PRESS ${buttonName("a", 2)}`, SCREEN_WIDTH - 60 - buttonName("a", 2).length * LETTER_WIDTH, 5, GREY);
 
   const width = lanterns.length * 9 + 6 + embers.length * 9;
   let x = Math.round((SCREEN_WIDTH - width) / 2);
@@ -75,7 +75,7 @@ export function drawSigns(signs: readonly Sign[]): void {
   for (const sign of signs) {
     const { x, y } = toScreen(sign);
     if (x < -120 || x > SCREEN_WIDTH) continue;
-    sign.lines.forEach((line, i) => outlined(line, x, y + i * 8, WHITE));
+    sign.lines().forEach((line, i) => outlined(line, x, y + i * 8, WHITE));
   }
 }
 
@@ -92,8 +92,8 @@ function drawPanel(y: number, height: number): void {
 export function drawPause(): void {
   drawPanel(84, 66);
   bigCentered("PAUSE", 92);
-  centered("A (KEY X): GO ON", 118, WHITE);
-  centered("SELECT (KEY RIGHT SHIFT): LEAVE", 132, WHITE);
+  centered(`${buttonName("a")}: GO ON`, 118, WHITE);
+  centered(`${buttonName("select")}: LEAVE`, 132, WHITE);
 }
 
 export function drawResult(level: number, time: number, isBest: boolean, embers: readonly Ember[]): void {
@@ -103,12 +103,12 @@ export function drawResult(level: number, time: number, isBest: boolean, embers:
   centered(`TIME ${clockText(time)}`, 102, WHITE);
   centered(isBest ? "NEW BEST TIME!" : `BEST ${clockText(bestTime(level))}`, 112, isBest ? YELLOW : GREY);
   centered(`EMBERS ${embers.filter((ember) => ember.taken).length} OF ${embers.length}`, 126, WHITE);
-  if (frame() % 60 < 44) centered(`A (KEY X): ${goesOn}`, 146, YELLOW);
+  if (frame() % 60 < 44) centered(`${buttonName("a")}: ${goesOn}`, 146, YELLOW);
 }
 
 export function drawLost(canAnswer: boolean): void {
   bigCentered("THE DARK WINS", 84);
   if (!canAnswer) return;
-  if (frame() % 60 < 44) centered("A (KEY X): TRY AGAIN", SCREEN_HEIGHT / 2, YELLOW);
-  centered("B (KEY C): BACK TO THE TITLE", SCREEN_HEIGHT / 2 + 12, GREY);
+  if (frame() % 60 < 44) centered(`${buttonName("a")}: TRY AGAIN`, SCREEN_HEIGHT / 2, YELLOW);
+  centered(`${buttonName("b")}: BACK TO THE TITLE`, SCREEN_HEIGHT / 2 + 12, GREY);
 }

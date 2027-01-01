@@ -1,5 +1,5 @@
 // Everything written on the screen: score, messages, map, title and end screens.
-import { WINDOW, clear, drawTo, image, loadPixels, planeBitmap, planeOff, rect, sprite, text } from "cart-sdk";
+import { WINDOW, buttonName, clear, drawTo, image, loadPixels, planeBitmap, planeOff, rect, sprite, text } from "cart-sdk";
 import type { Plane } from "cart-sdk";
 import { COLS, HOUSE, LAWN, RAIL, ROAD, ROWS, SEA, T, TRAIL, ZEBRA, district, ground } from "./city.ts";
 import { drawPopups } from "./effects.ts";
@@ -256,7 +256,7 @@ function drawBrief(): void {
     if (left > 0) text(line.slice(0, left), 60, 119 + k * 9, 7);
     left -= line.length;
   });
-  if (game.modeTime % 40 < 28) text("X: TAKE THE JOB", 130, 162, 16);
+  if (game.modeTime % 40 < 28) center(`${buttonName("a")}: TAKE THE JOB`, 162, 16);
 }
 
 function drawPause(): void {
@@ -273,15 +273,15 @@ function drawPause(): void {
   sprite("dot", 210, 100, { zoom: 2, colors: "dot-garage", priority: WINDOW });
   line(99, "  GARAGE");
   line(120, "ON FOOT", 13);
-  line(129, "X  ATTACK");
-  line(137, "C  TAKE A CAR");
-  line(145, "SHIFT  WEAPON");
+  line(129, `${buttonName("a")}  ATTACK`);
+  line(137, `${buttonName("b")}  TAKE A CAR`);
+  line(145, `${buttonName("select")}  WEAPON`);
   line(158, "IN A CAR", 13);
   line(167, "UP DOWN  DRIVE");
-  line(175, "X  HANDBRAKE");
-  line(183, "C  GET OUT");
-  line(191, "SHIFT  HORN");
-  center("ENTER: BACK TO THE STREET", 217, 16);
+  line(175, `${buttonName("a")}  HANDBRAKE`);
+  line(183, `${buttonName("b")}  GET OUT`);
+  line(191, `${buttonName("select")}  HORN`);
+  center(`${buttonName("start")}: BACK TO THE STREET`, 217, 16);
 }
 
 function drawTitle(): void {
@@ -294,10 +294,10 @@ function drawTitle(): void {
   center("AN OPEN CITY OF BAD IDEAS", 12, 5);
   if (game.modeTime % 50 < 34) {
     rect(100, 172, 120, 15, 1);
-    text("PRESS ENTER TO START", 120, 177, 7);
+    center(`PRESS ${buttonName("start")} TO START`, 177, 7);
   }
-  text("ON FOOT  ARROWS: WALK   X: ATTACK   C: TAKE A CAR   R.SHIFT: WEAPON", 28, 212, 6);
-  text("IN A CAR  UP DOWN: DRIVE   LEFT RIGHT: STEER   X: HANDBRAKE   C: OUT", 26, 224, 6);
+  center(`ON FOOT  ${buttonName("cross")}: WALK   ${buttonName("a")}: ATTACK   ${buttonName("b")}: TAKE A CAR   ${buttonName("select")}: WEAPON`, 212, 6);
+  center(`IN A CAR  UP DOWN: DRIVE   LEFT RIGHT: STEER   ${buttonName("a")}: HANDBRAKE   ${buttonName("b")}: OUT`, 224, 6);
 }
 
 const RANKS = ["PASSENGER", "PICKPOCKET", "GETAWAY DRIVER", "WISE GUY", "RIGHT HAND", "LEGEND OF BRASSPORT"];
@@ -322,5 +322,5 @@ function drawEnd(): void {
   center(`JOBS DONE: ${game.job} OF ${JOBS.length}     CARS WRECKED: ${game.wrecked}`, 134, 6);
   center(`DRIVERS THROWN OUT: ${game.stolen}     ARRESTS: ${game.busts}`, 144, 6);
   center(`RANK: ${RANKS[rank]}`, 160, 30);
-  if (game.modeTime > 60 && game.modeTime % 50 < 34) center("PRESS ENTER TO PLAY AGAIN", 186, 7);
+  if (game.modeTime > 60 && game.modeTime % 50 < 34) center(`PRESS ${buttonName("start")} TO PLAY AGAIN`, 186, 7);
 }

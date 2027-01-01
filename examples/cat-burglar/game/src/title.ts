@@ -1,6 +1,6 @@
 // The title: the cat walks along the stalls with her fish, and a merchant looks for her.
 
-import { frame, playMusic, playSound, sprite, usePalette, watch } from "cart-sdk";
+import { buttonName, frame, playMusic, playSound, sprite, usePalette, watch } from "cart-sdk";
 import { placeAnimals } from "./animals.ts";
 import { placeCamera } from "./camera.ts";
 import { cat, placeCat } from "./cat.ts";
@@ -88,7 +88,7 @@ function draw(age: number): void {
   bigCentered("CAT", 8, 2);
   bigCentered("BURGLAR", 38, 2);
   const level = LEVELS[chosen]!;
-  if (isBlinkOn()) centered("PRESS A (KEY X) TO START", 73, ink.yellow);
+  if (isBlinkOn()) centered(`PRESS ${buttonName("a")} TO START`, 73, ink.yellow);
   if (openedLevels() > 1) {
     centered(`« MARKET ${chosen + 1}: ${level.name} »`, 82, ink.white);
     const best = bestTime(chosen) > 0 ? `BEST ${clockText(bestTime(chosen))}` : "NOT ROBBED YET";
@@ -100,10 +100,10 @@ function draw(age: number): void {
     centered("STEAL THE FISH, FEED YOUR KITTENS,", 82, ink.white);
     centered("AND STAY OUT OF THE MERCHANTS' SIGHT", 90, ink.white);
   }
-  outlined("ARROWS: WALK", 6, 212, ink.white);
-  outlined("A (KEY X): DASH", 6, 221, ink.white);
-  outlined("B (KEY C): MEOW", 6, 230, ink.white);
-  outlined("ENTER: PAUSE", 100, 230, ink.grey);
+  outlined(`${buttonName("cross")}: WALK`, 6, 212, ink.white);
+  outlined(`${buttonName("a")}: DASH`, 6, 221, ink.white);
+  outlined(`${buttonName("b")}: MEOW`, 6, 230, ink.white);
+  outlined(`${buttonName("start")}: PAUSE`, 100, 230, ink.grey);
   if (leftAt >= 0) drawIris(160, 120, 1 - (frame() - leftAt) / 30);
   else drawIris(160, 120, age / 45);
 }

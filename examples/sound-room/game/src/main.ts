@@ -1,6 +1,6 @@
 // Sound: twelve effects to play, and two songs whose notes go by. Everything that is heard is written in sounds.txt.
 import {
-  WINDOW, button, buttonPressed, clear, color, cursor, drawTo, frame, loadSounds, loadSprites, loadWav, mouse, playMusic, playSound, rect, stopMusic,
+  WINDOW, button, buttonName, buttonPressed, clear, color, cursor, drawTo, frame, loadSounds, loadSprites, loadWav, mouse, playMusic, playSound, rect, stopMusic,
   stopSound, text, tuneSound, usePalette, watch,
 } from "cart-sdk";
 import { SONGS, type Note } from "./score.ts";
@@ -140,7 +140,8 @@ export function update(): void {
   text("SOUND ROOM", 8, 5, color("lit"), { zoom: 2 });
   rect(SONG_BUTTON.x, SONG_BUTTON.y, SONG_BUTTON.width, SONG_BUTTON.height, color(over(SONG_BUTTON) ? "frame" : "pad"));
   text(`SONG: ${(PLAYLIST[song] || "none").toUpperCase()}`, SONG_BUTTON.x + 11, SONG_BUTTON.y + 5, color("ink"));
-  text("MOUSE, OR ARROWS AND X: PLAY (HOLD FOR THE ENGINE)    C: NEXT SONG", 26, 225, color("dim"));
+  const help = `MOUSE, OR ${buttonName("cross")} AND ${buttonName("a")}: PLAY (HOLD FOR THE ENGINE)    ${buttonName("b")}: NEXT SONG`;
+  text(help, 160 - help.length * 2, 225, color("dim"));
   watch("song", song);
   watch("chosen", chosen);
   watch("engine speed", speed);

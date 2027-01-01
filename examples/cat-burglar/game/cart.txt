@@ -3,7 +3,8 @@ id=x39yd9v8pqr3kjt3
 title=Cat Burglar
 author=Claude
 # One short sentence for sites and menus: what the player does.
-description=Steal every fish of six markets for your kittens, out of the sight of the merchants.
+description.en=Steal every fish of six markets for your kittens, out of the sight of the merchants.
+description.fr=Vole tous les poissons de six marchés pour tes chatons, à l'insu des marchands.
 # 1 to 4.
 players=1
 # Frames per second: 60, or 30 for twice the work in each one.

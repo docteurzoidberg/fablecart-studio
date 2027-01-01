@@ -188,6 +188,18 @@ declare module "cart-sdk" {
   export function button(button: Button, player?: Player): boolean;
   /** True only on the frame where the button goes down. */
   export function buttonPressed(button: Button, player?: Player): boolean;
+  /**
+   * What is written on this button, on what this player holds: "X" on a keyboard, "CROSS" on a PlayStation gamepad. `"cross"` is the name of the
+   * four directions together, "ARROWS" or "D-PAD". 8 characters at most, in capitals. It changes when the player plugs a gamepad, so ask again each time
+   * the text is drawn: text(`PRESS ${buttonName("a")} TO JUMP`, 8, 8, 7). Never write the name of a key yourself. For texts only: the game must play
+   * the same whatever the name.
+   */
+  export function buttonName(button: Button | "cross", player?: Player): string;
+  /**
+   * The language of the player among those of the line `languages=fr,en` of cart.txt, such as "fr": always one of them, the first one for a player who
+   * reads none. It does not change during the game. Without this line, an empty text.
+   */
+  export function language(): string;
 
   /** The mouse, for a game with the line `mouse=yes` in cart.txt. */
   export interface Mouse {

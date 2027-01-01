@@ -3,7 +3,8 @@ id=r6zu2c7p3uc9ua4v
 title=Living Colors
 author=Fablecart
 # One short sentence for sites and menus: what the player does.
-description=A picture painted once. The day, the night, the river and the fire are only colors that change.
+description.en=A picture painted once. The day, the night, the river and the fire are only colors that change.
+description.fr=Une image peinte une seule fois. Le jour, la nuit, la rivière et le feu ne sont que des couleurs qui changent.
 players=1
 # An image of sprites.txt.
 icon=flame

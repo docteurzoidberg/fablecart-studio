@@ -3,7 +3,8 @@ id=eibgz2qrs2xuzctx
 title=Lantern Keep
 author=Claude
 # One short sentence for sites and menus: what the player does.
-description=Light the lanterns of six levels before the ghosts catch you, alone or with a friend.
+description.en=Light the lanterns of six levels before the ghosts catch you, alone or with a friend.
+description.fr=Allume les lanternes de six niveaux avant que les fantômes t'attrapent, seul ou à deux.
 # 1 to 4.
 players=2
 # An image of sprites.txt, such as hero:4 or hero.jump, or a PNG file.

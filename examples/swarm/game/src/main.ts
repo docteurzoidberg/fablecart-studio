@@ -1,5 +1,5 @@
 // Sprites: the 512 of a frame, all turned, enlarged and colored from one small drawing.
-import { WINDOW, button, buttonPressed, clear, color, drawTo, frame, loadSounds, loadSprites, playMusic, playSound, rect, sprite, text, usePalette, watch } from "cart-sdk";
+import { WINDOW, button, buttonName, buttonPressed, clear, color, drawTo, frame, loadSounds, loadSprites, playMusic, playSound, rect, sprite, text, usePalette, watch } from "cart-sdk";
 
 const MOST = 512, LEAST = 16;
 const TURN = Math.PI * 2;
@@ -113,7 +113,8 @@ export function update(): void {
   text(`${count} SPRITES`, 6, 5, color("lit"), { zoom: 2 });
   text(SHAPES[shape]!.name, 314 - SHAPES[shape]!.name.length * 8, 5, color("ink"), { zoom: 2 });
   rect(0, 226, 320, 14, color("back"));
-  text(`UP, DOWN: HOW MANY    X: NEXT SHAPE    C: ${turning ? "STOP TURNING" : "TURN AGAIN"}`, 58, 230, color("dim"));
+  const help = `UP, DOWN: HOW MANY    ${buttonName("a")}: NEXT SHAPE    ${buttonName("b")}: ${turning ? "STOP TURNING" : "TURN AGAIN"}`;
+  text(help, 160 - help.length * 2, 230, color("dim"));
   watch("count", count);
   watch("shape", shape);
   watch("turning", turning);

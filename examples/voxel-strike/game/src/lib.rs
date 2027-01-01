@@ -249,8 +249,8 @@ impl Shooter {
                 panel(110, 60);
                 centered(&format!("STAGE {}: {}", self.world.stage + 1, STAGES[self.world.stage].name), 118, WHITE);
                 self.draw_result(130);
-                centered("X: TRY THIS STAGE AGAIN", 146, YELLOW);
-                centered("C: BACK TO THE TITLE", 156, GREY);
+                centered(&format!("{}: TRY THIS STAGE AGAIN", button_name(Button::A)), 146, YELLOW);
+                centered(&format!("{}: BACK TO THE TITLE", button_name(Button::B)), 156, GREY);
             }
             Screen::Victory => {
                 self.draw_status();
@@ -258,8 +258,8 @@ impl Shooter {
                 panel(106, 66);
                 centered("THE SKULL IS DUST. THE SKIES ARE FREE AGAIN.", 114, WHITE);
                 self.draw_result(128);
-                centered("X: FLY AGAIN", 148, YELLOW);
-                centered("C: BACK TO THE TITLE", 158, GREY);
+                centered(&format!("{}: FLY AGAIN", button_name(Button::A)), 148, YELLOW);
+                centered(&format!("{}: BACK TO THE TITLE", button_name(Button::B)), 158, GREY);
             }
         }
     }
@@ -285,14 +285,14 @@ impl Shooter {
         self.show_word(false, 0, 7.0, 42);
         self.show_word(false, 1, 7.0, 84);
         if self.time / 30 % 3 != 2 {
-            sign("PRESS ENTER OR X TO FLY", 113, YELLOW);
+            sign(&format!("PRESS {} OR {} TO FLY", button_name(Button::Start), button_name(Button::A)), 113, YELLOW);
         }
         rect(76, 196, 168, 39, NAVY);
         rect(76, 196, 168, 1, SLATE);
-        text("ARROWS       FLY", 84, 201, WHITE);
-        text("HOLD X       FIRE", 84, 209, WHITE);
-        text("C            BOMB", 84, 217, WHITE);
-        text("RIGHT SHIFT  CUBES OR SMOOTH GROUND", 84, 225, GREY);
+        text(&format!("{:<13}FLY", cross_name(1)), 84, 201, WHITE);
+        text(&format!("HOLD {:<8}FIRE", button_name(Button::A)), 84, 209, WHITE);
+        text(&format!("{:<13}BOMB", button_name(Button::B)), 84, 217, WHITE);
+        text(&format!("{:<13}CUBES OR SMOOTH GROUND", button_name(Button::Select)), 84, 225, GREY);
         rect(0, 0, 320, 11, NAVY);
         text(&format!("HIGH SCORE {:06}", self.high), 126, 3, WHITE);
     }
@@ -346,11 +346,11 @@ impl Shooter {
         if self.paused {
             panel(104, 26);
             centered("PAUSED", 110, YELLOW);
-            centered("ENTER: GO ON", 120, WHITE);
+            centered(&format!("{}: GO ON", button_name(Button::Start)), 120, WHITE);
             return;
         }
         if self.demo && self.time / 40 % 3 != 2 {
-            sign("DEMO - PRESS ENTER", 210, YELLOW);
+            sign(&format!("DEMO - PRESS {}", button_name(Button::Start)), 210, YELLOW);
         }
         match world.phase {
             Phase::Waves if (10..150).contains(&world.time) => {

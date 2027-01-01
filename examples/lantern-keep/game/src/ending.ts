@@ -1,6 +1,6 @@
 // The end: the night goes away over the castle, with all its lanterns lit.
 
-import { frame, playMusic, usePalette, watch } from "cart-sdk";
+import { buttonName, frame, playMusic, usePalette, watch } from "cart-sdk";
 import { placeCamera, roomSprite } from "./camera.ts";
 import { clearEffects, sparks, updateEffects } from "./effects.ts";
 import { bigCentered, centered, startHud } from "./hud.ts";
@@ -74,5 +74,5 @@ function drawTexts(): void {
   centered(`BEST TIMES TOGETHER ${clockText(total)}`, 62, WHITE);
   centered(`EMBERS ${allEmbersFound()} OF ${ALL_EMBERS}`, 74, YELLOW);
   centered("THANK YOU FOR PLAYING", 92, WHITE);
-  if (frame() % 60 < 44) centered("PRESS A (KEY X)", 106, YELLOW);
+  if (frame() % 60 < 44) centered(`PRESS ${buttonName("a")}`, 106, YELLOW);
 }

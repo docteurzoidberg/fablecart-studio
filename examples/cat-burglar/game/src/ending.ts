@@ -1,6 +1,6 @@
 // The ending: the kittens have dinner, and the merchants wonder where the fish went.
 
-import { frame, playMusic, sprite, usePalette, watch } from "cart-sdk";
+import { buttonName, frame, playMusic, sprite, usePalette, watch } from "cart-sdk";
 import { placeAnimals } from "./animals.ts";
 import { camera, placeCamera } from "./camera.ts";
 import { cat, placeCat } from "./cat.ts";
@@ -50,7 +50,7 @@ export function update(): Next {
   centered("THE MERCHANTS STILL BLAME THE PIGEONS", 65, ink.white);
   const stars = allStars();
   centered(stars === LEVELS.length * 3 ? "EVERY STAR: YOU ARE A SHADOW" : `STARS ${stars} OF ${LEVELS.length * 3}`, 80, ink.yellow);
-  if (age > 120 && isBlinkOn()) centered("A (KEY X): BACK TO THE TITLE", 224, ink.yellow);
+  if (age > 120 && isBlinkOn()) centered(`${buttonName("a")}: BACK TO THE TITLE`, 224, ink.yellow);
   drawIris(world.den.x - camera.x, world.den.y - camera.y, age / 45);
   watch("phase", 10);
   watch("ending", 1);

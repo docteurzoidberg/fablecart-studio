@@ -1,6 +1,6 @@
 // What is written over the market, on the plane WINDOW.
 
-import { WINDOW, clear, color, drawTo, frame, rect, sprite, text } from "cart-sdk";
+import { WINDOW, buttonName, clear, color, drawTo, frame, rect, sprite, text } from "cart-sdk";
 import { BAR, SCREEN_HEIGHT, SCREEN_WIDTH } from "./camera.ts";
 import { DASH_REST, MEOW_REST, cat, colorsOf } from "./cat.ts";
 import { LEVELS } from "./levels.ts";
@@ -74,7 +74,7 @@ export function drawIntro(level: number): void {
   rect(0, 78, SCREEN_WIDTH, 40, ink.bar);
   centered(`MARKET ${level + 1} OF ${LEVELS.length}`, 84, ink.yellow);
   bigCentered(name, 95);
-  drawHint(hint);
+  drawHint(hint());
 }
 
 export function drawHint(hint: readonly string[]): void {
@@ -86,10 +86,10 @@ export function drawHint(hint: readonly string[]): void {
 export function drawPause(): void {
   drawPanel(76, 88);
   bigCentered("PAUSE", 84);
-  centered("ARROWS: WALK", 108, ink.white);
-  centered("A (KEY X): DASH   B (KEY C): MEOW", 118, ink.white);
-  centered("START (KEY ENTER): GO ON", 136, ink.yellow);
-  centered("SELECT (RIGHT SHIFT): LEAVE", 148, ink.grey);
+  centered(`${buttonName("cross")}: WALK`, 108, ink.white);
+  centered(`${buttonName("a")}: DASH   ${buttonName("b")}: MEOW`, 118, ink.white);
+  centered(`${buttonName("start")}: GO ON`, 136, ink.yellow);
+  centered(`${buttonName("select")}: LEAVE`, 148, ink.grey);
 }
 
 export interface Result {
@@ -114,7 +114,7 @@ export function drawResult(result: Result, age: number): void {
   if (age < 100) return;
   centered(`TIME ${clockText(result.time)}`, 128, ink.white);
   centered(result.isBest ? "NEW BEST TIME!" : `BEST ${clockText(bestTime(result.level))}`, 138, result.isBest ? ink.green : ink.grey);
-  if (isBlinkOn()) centered(result.level + 1 < LEVELS.length ? "A (KEY X): NEXT MARKET" : "A (KEY X): GO HOME", 160, ink.yellow);
+  if (isBlinkOn()) centered(`${buttonName("a")}: ${result.level + 1 < LEVELS.length ? "NEXT MARKET" : "GO HOME"}`, 160, ink.yellow);
 }
 
 export function drawOver(canAnswer: boolean): void {
@@ -122,6 +122,6 @@ export function drawOver(canAnswer: boolean): void {
   bigCentered("NO SUPPER!", 86);
   centered("THE MERCHANTS KEEP THEIR FISH", 108, ink.white);
   if (!canAnswer) return;
-  if (isBlinkOn()) centered("A (KEY X): TRY AGAIN", 124, ink.yellow);
-  centered("B (KEY C): BACK TO THE TITLE", 136, ink.grey);
+  if (isBlinkOn()) centered(`${buttonName("a")}: TRY AGAIN`, 124, ink.yellow);
+  centered(`${buttonName("b")}: BACK TO THE TITLE`, 136, ink.grey);
 }

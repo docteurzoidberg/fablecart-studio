@@ -3,7 +3,8 @@ id=d2iaquk8khghuk4z
 title=Swarm
 author=Fablecart
 # One short sentence for sites and menus: what the player does.
-description=The 512 sprites of a frame, all turned, enlarged and colored from one small drawing.
+description.en=The 512 sprites of a frame, all turned, enlarged and colored from one small drawing.
+description.fr=Les 512 sprites d'une image, tournés, agrandis et colorés à partir d'un seul petit dessin.
 players=1
 # An image of sprites.txt.
 icon=gem

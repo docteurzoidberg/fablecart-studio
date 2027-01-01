@@ -3,7 +3,8 @@ id=j5eng85d9xvsqede
 title=Voxel Flight
 author=Fablecart
 # One short sentence for sites and menus: what the player does.
-description=Fly over a valley and catch the balloons. The ground is made of cubes with or without textures, or smooth.
+description.en=Fly over a valley and catch the balloons. The ground is made of cubes with or without textures, or smooth.
+description.fr=Survole une vallée et attrape les ballons. Le sol est fait de cubes, avec ou sans textures, ou lisse.
 players=1
 # An image of sprites.txt.
 icon=things.balloon

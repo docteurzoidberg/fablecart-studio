@@ -1,6 +1,6 @@
 // Voxels: a landscape drawn by the "voxel" library, as textured cubes, plain cubes or a smooth ground.
 import {
-  WINDOW, button, buttonPressed, clear, color, drawTo, frame, loadSounds, loadSprites, planeBitmap, playMusic, playSound, rect, setColor, sprite, text,
+  WINDOW, button, buttonName, buttonPressed, clear, color, drawTo, frame, loadSounds, loadSprites, planeBitmap, playMusic, playSound, rect, setColor, sprite, text,
   unloadSprites, usePalette, watch,
 } from "cart-sdk";
 import { blocks, draw, height, landscape, project, scale, screenX, screenY } from "voxel";
@@ -84,7 +84,8 @@ export function update(): void {
   rect(0, 0, 320, 9, color("black"));
   text(`BALLOONS ${BALLOONS - balloons.length}/${BALLOONS}`, 4, 2, color("yellow"));
   text(`GROUND: ${GROUNDS[ground]}`, 122, 2, color("white"));
-  text("ARROWS  X: FASTER  C: GROUND", 204, 2, color("gray"));
+  const help = `${buttonName("a")}: FASTER  ${buttonName("b")}: GROUND`;
+  text(help, 316 - help.length * 4, 2, color("gray"));
   if (!balloons.length) text("ALL THE BALLOONS!", 92, 60, color(frame() % 40 < 20 ? "yellow" : "white"), { zoom: 2 });
   watch("balloons", balloons.length);
   watch("ground", ground);

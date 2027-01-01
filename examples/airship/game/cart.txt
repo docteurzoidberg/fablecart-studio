@@ -3,7 +3,8 @@ id=6ufugte57hhvbtfv
 title=Airship
 author=Fablecart
 # One short sentence for sites and menus: what the player does.
-description=Scrolling planes, then planes that turn and grow, then a plane that becomes the ground.
+description.en=Scrolling planes, then planes that turn and grow, then a plane that becomes the ground.
+description.fr=Des plans qui défilent, puis qui tournent et grandissent, puis un plan qui devient le sol.
 players=1
 # An image of sprites.txt.
 icon=side

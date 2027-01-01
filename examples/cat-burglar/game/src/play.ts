@@ -229,7 +229,7 @@ function draw(age: number): void {
   startHud();
   drawWords();
   drawBar(game.lives, game.time);
-  if (game.phase === "play" && game.lives === LIVES && age < HINT && game.time < HINT) drawHint(LEVELS[game.level]!.hint);
+  if (game.phase === "play" && game.lives === LIVES && age < HINT && game.time < HINT) drawHint(LEVELS[game.level]!.hint());
   if (game.phase === "pause") drawPause();
   if (game.phase === "over") drawOver(age > 60);
   if (game.phase === "clear" && result) drawResult(result, age);

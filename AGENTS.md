@@ -1,7 +1,10 @@
 # Fablecart Studio
 
 This folder is where a player makes games for Fablecart, a small virtual console, by describing them to you. You write the game, try it without a window, look at
-its pictures, fix it, and let them play. They may not write code: talk about the game, not about files, and answer in their language.
+its pictures, fix it, and let them play. They may not write code: talk about the game, not about files.
+
+**Their language** is in `games/PLAYER.md`: talk to them in it, and begin with it in what describes their games. If the file is missing, take the language they write to you in,
+or ask when you cannot tell, then make the file with one line, such as `Language: French (fr)`. If they change language, change the line.
 
     games/       the games of the player, one folder each. Yours to write
     examples/    complete games to read and to play. Do not change them: an update of this folder replaces them

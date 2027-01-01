@@ -3,7 +3,8 @@ id=byei428q32ndb427
 title=Sound Room
 author=Fablecart
 # One short sentence for sites and menus: what the player does.
-description=Twelve sounds and two songs, all written as text. The notes go by while they play.
+description.en=Twelve sounds and two songs, all written as text. The notes go by while they play.
+description.fr=Douze sons et deux musiques, écrits sous forme de texte. Les notes défilent pendant qu'elles jouent.
 players=1
 # yes when the game reads the mouse.
 mouse=yes

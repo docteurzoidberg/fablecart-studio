@@ -3,7 +3,8 @@ id=nrjepptpkz48uizn
 title=Voxel Strike
 author=an agent, from one sentence
 # One short sentence for sites and menus: what the player does.
-description=Three stages, three bosses, and enemies that burst into their own cubes.
+description.en=Three stages, three bosses, and enemies that burst into their own cubes.
+description.fr=Trois niveaux, trois boss, et des ennemis qui éclatent en petits cubes.
 # 1 to 4.
 players=1
 # An image of sprites.txt, such as hero:4 or hero.jump, or a PNG file.
