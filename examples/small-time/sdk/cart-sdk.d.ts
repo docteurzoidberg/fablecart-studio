@@ -149,7 +149,7 @@ declare module "cart-sdk" {
 
   /** Shows the plane from its pixel (x, y). Cancels transform and floor. */
   export function scroll(plane: Plane, x: number, y: number): void;
-  /** Shifts one screen line (0 to 239) of a plane, for waves and parallax. Stays until changed. */
+  /** Shifts one screen line (0 to 239) of a plane, for waves and parallax. Stays until changed, and does nothing during transform and floor. */
   export function scrollLine(plane: Plane, line: number, offset: number): void;
   /**
    * Shows a plane through a camera above its pixel (x, y), which is at the center of the screen.
@@ -160,6 +160,7 @@ declare module "cart-sdk" {
   /**
    * Shows a plane as a floor in perspective, below the screen line `horizon`.
    * The camera is above pixel (x, y) and looks towards `angle`: 0 is up on the map, 90 is right.
+   * `height` is how high it is, in pixels of the map, 1 to 1024: a point at `d` pixels ahead is on the line horizon + height * 160 / d.
    */
   export function floor(plane: Plane, x: number, y: number, angle: number, height: number, horizon: number): void;
 
@@ -265,7 +266,7 @@ declare module "cart-sdk" {
   export function loadSounds(file: string): void;
   /** Loads a WAV file of the game as sample 0 to 63. Together, samples hold 2 MB: 21 seconds at 48000 Hz. */
   export function loadWav(sample: number, file: string): void;
-  /** Loads a computed sample: values from -1 to 1, `rate` of them per second. */
+  /** Loads a computed sample: values from -1 to 1, `rate` of them per second, 1000 to 48000. */
   export function loadSample(sample: number, rate: number, values: readonly number[]): void;
 
   type Digit = 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9;
@@ -293,7 +294,7 @@ declare module "cart-sdk" {
 
   /** Number of frames since the start. */
   export function frame(): number;
-  /** Random integer from 0 to `limit` - 1. Replays give the same numbers. */
+  /** Random integer from 0 to `limit` - 1. Other numbers each time that somebody plays; trials and replays always give the same. */
   export function random(limit: number): number;
   /**
    * Follows a number of the game: "fablecart run" then tells how it changed, frame by frame.

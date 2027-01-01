@@ -4,8 +4,7 @@ use crate::models::{self, Basis, Material, Model, Painter, Vec3, View, basis};
 use crate::terrain::{self, CENTER, Terrain, smoothstep};
 use crate::waves::{STAGES, Wave};
 use crate::{images, voxel};
-use cart_sdk::{Origin, SoundOptions, SpriteOptions, draw_to, image, play_music, play_music_once, play_sound, sprite_with, stop_music};
-use std::cell::Cell;
+use cart_sdk::{Origin, SoundOptions, SpriteOptions, draw_to, image, play_music, play_music_once, play_sound, random, sprite_with, stop_music};
 
 /// Units flown on each frame.
 const SPEED: f32 = 0.9;
@@ -23,20 +22,9 @@ const MAX_CUBES: usize = 340;
 /// Every `CHAIN_STEP` enemies destroyed without being hit, points are multiplied by one more.
 const CHAIN_STEP: i32 = 6;
 
-thread_local!(static SEED: Cell<u32> = const { Cell::new(1) });
-
-/// The game keeps its own random numbers, so that a flight only depends on its seed and the buttons.
-fn random() -> f32 {
-    let mut value = SEED.get();
-    value ^= value << 13;
-    value ^= value >> 17;
-    value ^= value << 5;
-    SEED.set(value);
-    (value >> 8) as f32 / (1 << 24) as f32
-}
-
 fn between(low: f32, high: f32) -> f32 {
-    low + (high - low) * random()
+    const STEPS: u32 = 1 << 24;
+    low + (high - low) * random(STEPS) as f32 / STEPS as f32
 }
 
 /// Plays a sound where something happens: on its side, and weaker when it is far.
@@ -197,8 +185,7 @@ fn clean_basis() -> Basis {
 }
 
 impl World {
-    pub fn new(stage: usize, seed: u32, calm: bool) -> Self {
-        SEED.set(seed.wrapping_mul(2654435761) | 1);
+    pub fn new(stage: usize, calm: bool) -> Self {
         let mut world = Self {
             stage,
             phase: Phase::Waves,

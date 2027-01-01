@@ -67,7 +67,7 @@ impl Game for Shooter {
             screen: Screen::Title,
             time: 0,
             terrain: Terrain::new(),
-            world: World::new(0, 1, true),
+            world: World::new(0, true),
             painter: Painter::new(),
             paused: false,
             demo: false,
@@ -180,7 +180,7 @@ impl Shooter {
         self.demo = false;
         self.terrain.restart(0);
         palette::sky(0, 0, 0.0);
-        self.world = World::new(0, 1, true);
+        self.world = World::new(0, true);
         play_music("title");
         self.enter(Screen::Title);
     }
@@ -195,7 +195,7 @@ impl Shooter {
         self.new_record = false;
         self.terrain.restart(stage);
         palette::sky(stage, stage, 0.0);
-        self.world = World::new(stage, frame() as u32, false);
+        self.world = World::new(stage, false);
         self.enter(Screen::Play);
     }
 

@@ -18,9 +18,6 @@ mod raw {
         pub safe fn set_color(index: i32, rgb: i32);
         /// Fills a rectangle of the current bitmap plane.
         pub safe fn rect(x: i32, y: i32, w: i32, h: i32, color: i32);
-        /// Shows an image for this frame only. (x, y) is its top left corner. Flag 1 flips it
-        /// horizontally, 2 vertically. At most 512 per frame. See also `sprite_with`.
-        pub safe fn sprite(id: i32, x: i32, y: i32, flags: i32);
         pub safe fn button(button: i32) -> i32;
         pub safe fn button_pressed(button: i32) -> i32;
         pub safe fn mouse(part: i32) -> i32;
@@ -30,7 +27,6 @@ mod raw {
         /// Number of frames since the start.
         pub safe fn frame() -> i32;
         pub safe fn random() -> i32;
-        pub safe fn sprite_ex(image: i32, x: i32, y: i32, flags: i32, priority: i32, angle: f32, zoom: f32);
         /// Selects the bitmap plane that receives `clear`, `rect` and `text`. Every frame starts with plane 0.
         pub safe fn draw_to(plane: i32);
         /// Hides a plane and forgets its content.
@@ -44,13 +40,14 @@ mod raw {
         pub safe fn tile(plane: i32, column: i32, row: i32) -> i32;
         /// Shows the plane from its pixel (x, y). Cancels `transform` and `floor`.
         pub safe fn scroll(plane: i32, x: i32, y: i32);
-        /// Shifts one screen line (0 to 239) of a plane, for waves and parallax. Stays until changed.
+        /// Shifts one screen line (0 to 239) of a plane, for waves and parallax. Stays until changed, and does nothing during `transform` and `floor`.
         pub safe fn scroll_line(plane: i32, line: i32, offset: i32);
         /// Shows a plane through a camera above its pixel (x, y), which is at the center of the screen.
         /// `angle` turns the camera clockwise, so the picture turns the other way. A zoom of 2 doubles the size.
         pub safe fn transform(plane: i32, x: f32, y: f32, angle: f32, zoom: f32);
         /// Shows a plane as a floor in perspective, below the screen line `horizon`. The camera is above
-        /// pixel (x, y) and looks towards `angle`: 0 is up on the map, 90 is right.
+        /// pixel (x, y) and looks towards `angle`: 0 is up on the map, 90 is right. `height` is how high it is, in pixels of
+        /// the map, 1 to 1024: a point at `d` pixels ahead is on the line `horizon + height * 160 / d`.
         pub safe fn floor(plane: i32, x: f32, y: f32, angle: f32, height: f32, horizon: i32);
         #[allow(clippy::too_many_arguments)]
         pub safe fn sprite_full(
@@ -102,7 +99,7 @@ mod raw {
 }
 
 pub use raw::{
-    clear, draw_to, floor, frame, plane_bitmap, plane_off, rect, scroll, scroll_line, set_color, set_tile, sprite, sprite_ex, stop_music,
+    clear, draw_to, floor, frame, plane_bitmap, plane_off, rect, scroll, scroll_line, set_color, set_tile, stop_music,
     tile, transform,
 };
 
@@ -202,6 +199,12 @@ impl Default for SpriteOptions {
     fn default() -> Self {
         Self { flip_x: false, flip_y: false, priority: 3, angle: 0.0, zoom: 1.0, origin: None, colors: None, since: 0 }
     }
+}
+
+/// Shows an image for this frame only. (x, y) is its top left corner. Flag 1 flips it horizontally, 2 vertically, 3 both. At most 512 per
+/// frame. See also [`sprite_with`].
+pub fn sprite(id: i32, x: i32, y: i32, flags: i32) {
+    raw::sprite_full(id, x, y, flags, 3, 0.0, 1.0, 0, 0, 0, -1);
 }
 
 /// Shows an image or an animation for this frame only, with options:
@@ -550,7 +553,7 @@ pub fn load() -> Option<String> {
     Some(String::from_utf8_lossy(&bytes).into_owned())
 }
 
-/// Random integer in `0..limit`. Replays give the same numbers.
+/// Random integer in `0..limit`. Other numbers each time that somebody plays; trials and replays always give the same.
 pub fn random(limit: u32) -> u32 {
     raw::random() as u32 % limit
 }
@@ -584,13 +587,13 @@ pub fn log(message: &str) {
 
 /// Turns a plane into a map of 8x8 or 16x16 tiles.
 pub fn plane_tiles(plane: i32, columns: i32, rows: i32, size: i32) {
-    assert!(raw::plane_tiles(plane, columns, rows, size) != 0, "plane_tiles: 1 to 256 columns and rows, tiles of 8 or 16");
+    assert!(raw::plane_tiles(plane, columns, rows, size) != 0, "plane_tiles: planes 0 to 4, 1 to 256 columns and rows, tiles of 8 or 16");
 }
 
 /// Fills the whole map with image numbers, row by row. -1 is an empty cell.
 pub fn set_map(plane: i32, cells: &[i16]) {
     let ok = unsafe { raw::set_map(plane, cells.as_ptr().cast(), size_of_val(cells)) };
-    assert!(ok != 0, "set_map: the plane must be a tile map with exactly {} cells", cells.len());
+    assert!(ok != 0, "set_map: plane {plane} must be a tile map with exactly {} cells, and each cell an image from 0 to 1023, or -1", cells.len());
 }
 
 /// Loads an image from palette indices, row by row.
@@ -644,7 +647,7 @@ pub fn load_wav(sample: i32, file: &[u8]) {
     checked(unsafe { raw::load_wav(sample, file.as_ptr(), file.len()) });
 }
 
-/// Loads a computed sample, `rate` values per second.
+/// Loads a computed sample, `rate` values per second, 1000 to 48000.
 #[track_caller]
 pub fn load_sample(sample: i32, rate: i32, values: &[i16]) {
     checked(unsafe { raw::load_sample(sample, rate, values.as_ptr().cast(), size_of_val(values)) });
