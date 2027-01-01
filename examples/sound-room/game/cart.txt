@@ -10,5 +10,7 @@ players=1
 mouse=yes
 # An image of sprites.txt.
 icon=note
+# A PNG file of 320x240 for the page of the game. Made by tools/build_covers.py.
+cover=cover.png
 source=open
 category=demo

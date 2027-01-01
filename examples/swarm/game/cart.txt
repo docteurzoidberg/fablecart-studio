@@ -8,5 +8,7 @@ description.fr=Les 512 sprites d'une image, tournés, agrandis et colorés à pa
 players=1
 # An image of sprites.txt.
 icon=gem
+# A PNG file of 320x240 for the page of the game. Made by tools/build_covers.py.
+cover=cover.png
 source=open
 category=demo

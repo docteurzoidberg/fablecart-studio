@@ -1,7 +1,7 @@
 # Saves of the players belong to this id: never change it, but remove it from a copy that becomes another game.
 id=nrjepptpkz48uizn
 title=Voxel Strike
-author=an agent, from one sentence
+author=Claude
 # One short sentence for sites and menus: what the player does.
 description.en=Three stages, three bosses, and enemies that burst into their own cubes.
 description.fr=Trois niveaux, trois boss, et des ennemis qui éclatent en petits cubes.

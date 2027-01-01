@@ -1,7 +1,7 @@
 # Saves of the players belong to this id: never change it, but remove it from a copy that becomes another game.
 id=mhtvdqbbg6quvmet
 title=Small Time
-author=an agent, from one sentence
+author=Claude
 # One short sentence for sites and menus: what the player does.
 description.en=A city seen from above, eight jobs, cars to steal and police cars that hunt you down.
 description.fr=Une ville vue d'en haut, huit missions, des voitures à voler et des policiers à tes trousses.

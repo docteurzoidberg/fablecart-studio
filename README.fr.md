@@ -58,16 +58,16 @@ Ton agent les lit pour apprendre. Tu peux y jouer en ligne, ou les transformer :
 
 | Jeu | Ce que c'est |
 |---|---|
-| [Rock Shooter](https://docteurzoidberg.github.io/fablecart/play/?cart=../games/rock-shooter.wasm) | un petit jeu complet |
-| [Swarm](https://docteurzoidberg.github.io/fablecart/play/?cart=../games/swarm.wasm) | 512 sprites à la fois |
-| [Living Colors](https://docteurzoidberg.github.io/fablecart/play/?cart=../games/living-colors.wasm) | un village, du jour à la nuit |
-| [Airship](https://docteurzoidberg.github.io/fablecart/play/?cart=../games/airship.wasm) | un vol vu de côté, d'en haut, puis de derrière |
-| [Sound Room](https://docteurzoidberg.github.io/fablecart/play/?cart=../games/sound-room.wasm) | des sons et des musiques, à la souris |
-| [Voxel Flight](https://docteurzoidberg.github.io/fablecart/play/?cart=../games/voxel-flight.wasm) | un vol au-dessus d'une vallée de cubes |
-| [Lantern Keep](https://docteurzoidberg.github.io/fablecart/play/?cart=../games/lantern-keep.wasm) | un jeu de plateforme dans un château, seul ou à deux |
-| [Cat Burglar](https://docteurzoidberg.github.io/fablecart/play/?cart=../games/cat-burglar.wasm) | un chat vole des poissons à l'insu des marchands |
-| [Small Time](https://docteurzoidberg.github.io/fablecart/play/?cart=../games/small-time.wasm) | une ville, des voitures et la police |
-| [Voxel Strike](https://docteurzoidberg.github.io/fablecart/play/?cart=../games/voxel-strike.wasm) | un jeu de tir en relief, avec des boss |
+| [Rock Shooter](https://fablecart.tppt.eu/u/fablecart/rock-shooter) | un petit jeu complet |
+| [Swarm](https://fablecart.tppt.eu/u/fablecart/swarm) | 512 sprites à la fois |
+| [Living Colors](https://fablecart.tppt.eu/u/fablecart/living-colors) | un village, du jour à la nuit |
+| [Airship](https://fablecart.tppt.eu/u/fablecart/airship) | un vol vu de côté, d'en haut, puis de derrière |
+| [Sound Room](https://fablecart.tppt.eu/u/fablecart/sound-room) | des sons et des musiques, à la souris |
+| [Voxel Flight](https://fablecart.tppt.eu/u/fablecart/voxel-flight) | un vol au-dessus d'une vallée de cubes |
+| [Lantern Keep](https://fablecart.tppt.eu/u/fablecart/lantern-keep) | un jeu de plateforme dans un château, seul ou à deux |
+| [Cat Burglar](https://fablecart.tppt.eu/u/fablecart/cat-burglar) | un chat vole des poissons à l'insu des marchands |
+| [Small Time](https://fablecart.tppt.eu/u/fablecart/small-time) | une ville, des voitures et la police |
+| [Voxel Strike](https://fablecart.tppt.eu/u/fablecart/voxel-strike) | un jeu de tir en relief, avec des boss |
 
 ## Plus tard
 

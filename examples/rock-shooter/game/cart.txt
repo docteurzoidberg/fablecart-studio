@@ -8,5 +8,7 @@ description.fr=Un petit jeu complet dans un seul fichier court : le plus facile 
 players=1
 # An image of sprites.txt.
 icon=ship
+# A PNG file of 320x240 for the page of the game. Made by tools/build_covers.py.
+cover=cover.png
 source=open
 category=demo
